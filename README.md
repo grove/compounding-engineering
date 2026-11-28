@@ -6,7 +6,7 @@ The site is at [grove.github.io/compounding-engineering](https://grove.github.io
 
 ## Where to start
 
-- [Compounding Engineering in five minutes](https://grove.github.io/compounding-engineering/start/) introduces the central idea through an interactive effort model and a visual example, with a short team exercise, problem-based reading paths and common questions. [The full overview](https://grove.github.io/compounding-engineering/start/overview.html) connects the ideas and companion collections.
+- [Compounding Engineering in five minutes](https://grove.github.io/compounding-engineering/start/) introduces the central idea through an interactive effort model, a hypothetical path towards 10× and six mechanisms for changing work, with a short team exercise, problem-based reading paths and common questions. [The full overview](https://grove.github.io/compounding-engineering/start/overview.html) connects the ideas and companion collections.
 - [Where could 10× come from?](https://grove.github.io/engineering-that-compounds/essays/where-could-10x-come-from.html) develops the six mechanisms of transformation and their interactions.
 - [Paths towards 10×](https://grove.github.io/compounding-engineering/paths/) compares possible routes from recurring work to different ways of organizing engineering.
 - [When every customer needs an integration](https://grove.github.io/compounding-engineering/paths/customer-integrations.html) follows a hypothetical team through rejected designs, product decisions, independent delivery and a later capability.
@@ -35,6 +35,10 @@ The [coordination comparison](https://grove.github.io/compounding-engineering/ex
 - [Patterns of compounding engineering](https://grove.github.io/patterns-of-compounding-engineering/) provides specific interventions with examples, costs and reasons to stop.
 
 Essays and patterns remain in their own repositories. Link to them rather than keeping another copy here.
+
+## Test the newcomer experience
+
+Use the [newcomer usability test protocol](NEWCOMER-TESTING.md) to observe real readers, check comprehension and identify the next improvements. No sessions are reported yet.
 
 ## Work on the site
 
