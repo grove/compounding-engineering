@@ -72,25 +72,26 @@
       <section id="idea" class="learning-step">
         <p class="eyebrow">2 of 3 · Transformation</p>
         <h2>What if we removed the work?</h2>
-        <p>Suppose those 100 hours go into 100 requests to change opening hours. Rather than prepare each change faster, give customers safe self-service for ordinary requests.</p>
+        <p>Consider a different 100-hour example: support asks an engineer to investigate every order that never reaches a shop. AI can speed up diagnosis. A diagnostic tool could let support handle routine cases without waiting for engineering.</p>
         <figure class="positive-path" id="positive-path">
           <h3>A possible path towards 10×</h3>
-          <p class="scenario-caption">Illustrative engineering hours per 100 correctly completed requests</p>
+          <p class="scenario-caption">Illustrative engineering hours per 100 correctly diagnosed order reports</p>
           <div class="path-row"><div><span>Original process</span><strong>100 h</strong></div><div class="path-track" aria-hidden="true"><span style="width:100%"></span></div></div>
-          <div class="path-row"><div><span>10× faster coding</span><strong>73 h</strong></div><div class="path-track" aria-hidden="true"><span style="width:73%"></span></div></div>
-          <div class="path-row path-redesign"><div><span>Safe self-service</span><strong>10 h</strong></div><div class="path-track" aria-hidden="true"><span style="width:10%"></span></div></div>
-          <p>If 95 requests become safe self-service, five hours for exceptions and five for upkeep remain: <strong>10× the outcomes per recurring engineering hour.</strong></p>
-          <figcaption>Hypothetical, not measured: this is a narrow, steady-state result. Initial investment, customer effort, security and quality matter too; it is not organization-wide 10×.</figcaption>
+          <div class="path-row"><div><span>AI-assisted diagnosis</span><strong>40 h</strong></div><div class="path-track" aria-hidden="true"><span style="width:40%"></span></div></div>
+          <div class="path-row path-redesign"><div><span>Support diagnostic tool</span><strong>10 h</strong></div><div class="path-track" aria-hidden="true"><span style="width:10%"></span></div></div>
+          <p>If support can correctly diagnose 95 cases, five hours for engineering exceptions and five for upkeep remain: <strong>10× the correctly diagnosed reports per recurring engineering hour.</strong></p>
+          <figcaption>Hypothetical, not measured. Support still does work. Count that effort, initial investment, privacy, security and quality too. This is not organization-wide 10×.</figcaption>
         </figure>
         <details><summary>Compare the approaches and check the economics</summary>
           <div class="response-choices">
-          <article><h3>Acceleration</h3><p>An agent prepares the edit. The workflow remains.</p></article>
-          <article><h3>Automation</h3><p>A workflow handles routine requests and escalates exceptions.</p></article>
-          <article><h3>Transformation</h3><p>Safe self-service removes eligible requests from the engineering queue.</p></article>
+          <article><h3>Acceleration</h3><p>AI helps an engineer follow the order through logs. Each report still goes through engineering.</p></article>
+          <article><h3>Automation</h3><p>A diagnostic workflow reconstructs an order's path and identifies known failure patterns.</p></article>
+          <article><h3>Transformation</h3><p>Support can interpret routine cases and choose an approved next step without asking engineering. Uncertain cases are escalated.</p></article>
         </div>
-          <p>Hypothetical, not measured. If building self-service took 60 engineering hours, the first 100 requests would cost 70 hours in total. After six batches, 600 hours versus 120 is 5× including the investment, or 3.65× against the faster-coding alternative (438 hours). Customer effort, quality, security and other costs must also be evaluated. If self-service shifts the burden or creates risk, it may not be an improvement.</p>
+          <p>Assume each report originally takes an engineering hour, or 24 minutes with AI assistance. Those are illustrative inputs, not outputs from the coding calculator above. Assume building and verifying the diagnostic tool takes 60 engineering hours. After six batches, the original process takes 600 hours, AI-assisted diagnosis 240 hours, and the tool-based approach 120 hours (60 to build, 60 for exceptions and upkeep). That is 5× versus the original process and 2× versus AI assistance, before counting support effort, tool costs and other consequences.</p>
+          <p>AI could make the investment more attractive by helping the team investigate unfamiliar failure paths, prototype the tool and test it against known cases. If those activities become cheap enough relative to the work they remove, previously unaffordable improvements become worth investigating. This is a hypothesis to test, not a guarantee of AI savings.</p>
           <h3>What would have to be true?</h3>
-          <p>First investigate which requests are genuinely routine. Introduce a narrow interface with permission checks, validation, audit history and a route for exceptions. Compare it with straightforward automation: that may be cheaper and better for customers. Measure actual effort and waiting, adoption, incorrect changes and support burden before expanding. The illustrative 10× is a steady-state engineering-effort result for these requests, not for the whole organization.</p>
+          <p>Start with a few recurring, well-understood failure patterns. Give support a read-only, access-controlled view of an order's path, including enough evidence to identify what went wrong and an approved next step. Escalate ambiguous or high-risk cases; do not treat a diagnosis as a completed fix. Compare against simpler improvements and AI-assisted diagnosis. Measure actual engineering and support effort, waiting, diagnostic accuracy, resolution outcomes, tool costs and privacy risks before expanding.</p>
         </details>
       </section>
       <section id="compounding" class="learning-step">
@@ -99,12 +100,13 @@
         <figure class="capability-figure">
           
           <div class="capability-comparison">
-            <div><p class="eyebrow">Recurring return</p><p><strong>One automation</strong> handles many opening-hours requests.</p><p class="comparison-arrow" aria-hidden="true">↓</p><p class="capability-node">The same capability delivers value again.</p></div>
-            <div><p class="eyebrow">Possible compounding</p><p><strong>Opening-hours self-service</strong> develops scheduling knowledge, permissions and checks.</p><p class="comparison-arrow" aria-hidden="true">↓</p><p class="capability-node">Those investments help develop <strong>holiday-closure controls</strong>.</p></div>
+            <div><p class="eyebrow">Recurring return</p><p><strong>The diagnostic tool</strong> helps support investigate another missing order.</p><p class="comparison-arrow" aria-hidden="true">↓</p><p class="capability-node">The same capability saves work again.</p></div>
+            <div><p class="eyebrow">Possible compounding</p><p><strong>Recorded order histories and diagnostic checks</strong> help build tests that replay past failures against new software.</p><p class="comparison-arrow" aria-hidden="true">↓</p><p class="capability-node">A new capability: <strong>catch known failures before release.</strong></p></div>
           </div>
           <figcaption>Hypothetical examples. Compounding connects investments; it is not a fourth way to respond to a request.</figcaption>
         </figure>
-        <p>Compounding is when an earlier investment helps develop a different useful capability, after adaptation and upkeep are counted. Reuse alone is not enough. Automation and transformation can both contribute.</p>
+        <p>The first tool saves investigation time. It compounds if the knowledge and checks make developing reliable regression tests easier, after adaptation and upkeep are counted.</p>
+        <details><summary>Why is replay a different capability?</summary><p>A diagnostic tool explains a failure that already happened. A replay test reconstructs a past sequence of events in an isolated test environment, runs the new software against it and checks the expected behavior. Recorded histories and checks can help build those tests, but they still need representative, privacy-safe inputs, simulated dependencies and independent assertions. They must not place real orders or charge customers. Compare the cost and quality of building the replay capability with and without the earlier investment.</p></details>
       </section>
       <section id="introduction-complete" class="lesson-completion" aria-labelledby="completion-title">
         <p class="eyebrow">End of the five-minute introduction</p>
@@ -136,12 +138,12 @@
         <details class="worked-proposal"><summary>See a completed example experiment proposal</summary>
           <p class="scenario-caption">Hypothetical plan, not a completed experiment</p>
           <dl>
-            <dt>Outcome and obstacle</dt><dd>Correct opening-hours changes reach customers sooner. Today every request needs an engineer and review.</dd>
-            <dt>What we already have</dt><dd>A scheduling configuration, change history and representative examples of valid and invalid hours.</dd>
-            <dt>Change to try</dt><dd>Investigate a narrow self-service interface for one common request type, with permission and validation checks. Keep other requests manual.</dd>
-            <dt>Purpose</dt><dd>Improve current work; explore whether the same knowledge and checks help a later capability.</dd>
-            <dt>Evidence that would change our minds</dt><dd>Compare recent comparable requests against a small pilot. Record engineering and customer effort, waiting, incorrect changes, support and ongoing costs. Stop if checks fail or customer burden outweighs the benefit.</dd>
-            <dt>Next investment</dt><dd>Try a small holiday-closure prototype; compare the effort with an equivalent attempt without the earlier artifacts and include adaptation and upkeep.</dd>
+            <dt>Outcome and obstacle</dt><dd>Customers receive correct explanations and next steps sooner when an order goes missing. Today support depends on engineers to trace the order.</dd>
+            <dt>What we already have</dt><dd>Existing order IDs, event logs and anonymized examples of successful and failed order journeys.</dd>
+            <dt>Change to try</dt><dd>Prototype a read-only diagnostic for one common failure pattern. Give support a clear explanation, evidence and an approved next step. Escalate other cases.</dd>
+            <dt>Purpose</dt><dd>Reduce engineering involvement in routine diagnosis; explore whether the retained event histories and checks help create regression tests.</dd>
+            <dt>Evidence that would change our minds</dt><dd>Compare recent comparable reports against a small pilot. Record engineering and support effort, time to correct diagnosis, resolution outcomes, incorrect diagnoses and ongoing costs. Stop if accuracy, privacy or customer outcomes deteriorate.</dd>
+            <dt>Next investment</dt><dd>Replay a known failed order against a new implementation in an isolated environment. Compare the cost and quality of building the replay test with and without the retained histories and diagnostic checks, including adaptation and upkeep.</dd>
             <dt>Budget and review</dt><dd>One engineer and a product colleague, up to one week for discovery and a bounded prototype. Review before any wider rollout; keep, revise or stop using the evidence above.</dd>
           </dl>
         </details>
@@ -151,14 +153,14 @@
       <section id="mechanisms" class="learning-step">
         <p class="eyebrow">A toolkit for your next engineering conversation</p>
         <h2>Six ways to change the work</h2>
-        <p>The mechanisms can reinforce one another. Here is how they might interact in the scheduling example.</p>
+        <p>The mechanisms can reinforce one another. Here is how they might interact in the missing-order example.</p>
         <dl class="mechanism-toolkit">
-          <div><dt>Elimination</dt><dd><strong>Remove the request.</strong> Let customers manage ordinary opening hours.</dd></div>
-          <div><dt>Autonomy</dt><dd><strong>Reduce supervision.</strong> Validate permitted changes automatically; escalate exceptions.</dd></div>
-          <div><dt>Parallelism</dt><dd><strong>Remove the wait.</strong> Independent customer changes need not queue behind one specialist.</dd></div>
-          <div><dt>Simplification</dt><dd><strong>Reduce complexity.</strong> Replace special-case configurations with a small, understood scheduling model.</dd></div>
-          <div><dt>Learning</dt><dd><strong>Improve judgment.</strong> Investigate which exceptions reveal unmet customer needs.</dd></div>
-          <div><dt>Compounding</dt><dd><strong>Make the next investment easier.</strong> Use scheduling knowledge and checks to develop holiday-closure controls.</dd></div>
+          <div><dt>Elimination</dt><dd><strong>Remove the engineering request.</strong> Let support diagnose routine cases independently.</dd></div>
+          <div><dt>Autonomy</dt><dd><strong>Reduce supervision.</strong> Run routine diagnostic checks automatically; escalate uncertainty.</dd></div>
+          <div><dt>Parallelism</dt><dd><strong>Remove the wait.</strong> Support can investigate several independent orders without queuing behind one engineer.</dd></div>
+          <div><dt>Simplification</dt><dd><strong>Reduce complexity.</strong> Make order states and failure reasons consistent across systems.</dd></div>
+          <div><dt>Learning</dt><dd><strong>Improve judgment.</strong> Investigate recurring exceptions to discover which failure causes are worth removing.</dd></div>
+          <div><dt>Compounding</dt><dd><strong>Make the next investment easier.</strong> Use retained histories and diagnostic checks to develop regression replay tests.</dd></div>
         </dl>
         <p>These are questions to investigate, not factors to multiply. <a href="overview.html#ambition">Explore the mechanisms in more depth.</a></p>
       </section>
@@ -188,8 +190,8 @@
             <li>Earlier deployment capabilities help a team develop a new method for comparing architectures, at lower total cost and the required quality.</li>
           </ol>
           <details><summary>Reveal the answer</summary><p><strong>C.</strong> A describes acceleration. B describes a recurring return. C describes an earlier investment helping develop a different capability. In practice the lower cost and quality still need evidence.</p></details>
-          <p>Now try a different problem: support repeatedly needs an engineer to reconstruct a failed order. What could remove the wait, and what different capability might the solution enable?</p>
-          <details><summary>Compare your answer</summary><p>A safe, repeatable reconstruction tool that support can run and interpret could remove the need for an engineer on eligible cases. If the retained order histories and replay methods also reduce the cost of developing a way to test alternative order-processing designs, that could be compounding. Measure both effects, rather than inferring the second from the first.</p></details>
+          <p>Now try a different problem: every release waits for a platform specialist to verify that recovery works. What could remove the wait, and what different capability might that investment enable?</p>
+          <details><summary>Compare your answer</summary><p>A repeatable rollback rehearsal that teams can run and interpret could remove the need for a specialist on eligible releases. If its isolated environments and recovery checks also reduce the cost of developing a way to evaluate infrastructure upgrades under failure, that could be compounding. Measure both effects, rather than inferring the second from the first.</p></details>
         </details>
       </section>
       <section id="find-your-path">
