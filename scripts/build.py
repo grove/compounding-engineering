@@ -106,7 +106,7 @@ def build() -> None:
         source = ROOT / name
         if source.is_file():
             shutil.copy2(source, OUTPUT / name)
-    for name in ("assets", "adoption", "paths", "examples"):
+    for name in ("assets", "adoption", "paths", "examples", "start"):
         if (ROOT / name).is_dir():
             shutil.copytree(ROOT / name, OUTPUT / name)
     (OUTPUT / ".nojekyll").touch()
