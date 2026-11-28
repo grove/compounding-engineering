@@ -31,8 +31,9 @@ function setupEffortModel(doc){
     const breakdown="Before: "+share+" hours coding + "+result.other+" hours other work. After: "+format(result.codingAfter)+" hours coding + "+result.other+" hours other work.";
     byId("effort-breakdown").textContent=breakdown;
     byId("effort-remaining").textContent=format(result.remaining);
+    byId("effort-unit").textContent=result.remaining===1?"hour remaining":"hours remaining";
     byId("effort-gain").textContent=format(result.gain)+"×";
-    if(announce)byId("effort-announcement").textContent=format(result.remaining)+" hours remaining; "+format(result.gain)+" times overall improvement.";
+    if(announce)byId("effort-announcement").textContent=format(result.remaining)+(result.remaining===1?" hour remaining; ":" hours remaining; ")+format(result.gain)+" times overall improvement.";
   }
   for(const input of [shareInput,speedInput]){
     input.addEventListener("input",()=>render(false));

@@ -33,16 +33,16 @@
         <p class="eyebrow">Discover · 2 min</p>
         <h2>What if coding were almost free?</h2>
         <p>Suppose a team takes 100 hours to deliver a set of outcomes, including 30 hours of coding. Making coding ten times faster saves 27 hours, not 90. Try changing the assumptions.</p>
-        <div class="effort-model" aria-labelledby="effort-title">
+        <div class="effort-model" role="group" aria-labelledby="effort-title">
           <h3 id="effort-title">Explore the limits of acceleration</h3>
           <div id="effort-controls" hidden>
             <div class="effort-control">
-              <label for="coding-share">Share of effort spent coding <output id="coding-value" for="coding-share">30%</output></label>
+              <label for="coding-share">Share of effort spent coding <span class="range-value" id="coding-value" aria-hidden="true">30%</span></label>
               <input id="coding-share" type="range" min="0" max="100" step="5" value="30" aria-describedby="coding-range">
               <p id="coding-range" class="range-endpoints"><span>0%</span><span>100%</span></p>
             </div>
             <div class="effort-control">
-              <label for="coding-speed">How much faster coding becomes <output id="speed-value" for="coding-speed">10×</output></label>
+              <label for="coding-speed">How much faster coding becomes <span class="range-value" id="speed-value" aria-hidden="true">10×</span></label>
               <input id="coding-speed" type="range" min="1" max="100" step="1" value="10" aria-describedby="speed-range">
               <p id="speed-range" class="range-endpoints"><span>1×</span><span>100×</span></p>
             </div>
@@ -55,8 +55,8 @@
             <div class="effort-legend"><span><i class="coding-part"></i>Coding</span><span><i class="other-part"></i>Other work</span><span><i class="saved-part"></i>Effort saved</span></div>
           </div>
           <p id="effort-breakdown" class="effort-breakdown">Before: 30 hours coding + 70 hours other work. After: 3 hours coding + 70 hours other work.</p>
-          <div class="effort-results" aria-live="off">
-            <div><strong id="effort-remaining">73</strong><span>hours remaining</span></div>
+          <div class="effort-results">
+            <div><strong id="effort-remaining">73</strong><span id="effort-unit">hours remaining</span></div>
             <div><strong id="effort-gain">1.37×</strong><span>overall improvement</span></div>
           </div>
           <p id="effort-announcement" class="sr-only" role="status"></p>

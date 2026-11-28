@@ -27,7 +27,7 @@
 .effort-model h3, .capability-figure h3 { margin: 0 0 1rem; }
 .effort-control { margin-block: 1rem; }
 .effort-control label { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem 1rem; font-weight: 600; font-size: 1rem; }
-.effort-control output { color: var(--green); font-variant-numeric: tabular-nums; }
+.effort-control .range-value { color: var(--green); font-variant-numeric: tabular-nums; }
 .effort-control input { width: 100%; min-height: 44px; margin: 0; accent-color: var(--green); cursor: pointer; }
 .effort-control .range-endpoints { display: flex; justify-content: space-between; font-size: .8125rem; color: var(--muted); margin-top: -.25rem; }
 .effort-chart p { font-size: .875rem; margin: .6rem 0 .25rem; }
