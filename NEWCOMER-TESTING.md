@@ -12,7 +12,7 @@ Recruit at least five people who have not read the collections: ideally two engi
 
 ## Unassisted tasks
 
-Start each person on the homepage. Say: “Explore this resource as you would normally. Think aloud if you are comfortable. I will not explain the concepts during the tasks.” Record elapsed time, first click, wrong turns, hesitations and spontaneous questions; don't direct the participant toward a specific link.
+Start each person on the homepage. Record whether they notice the end of the five-minute introduction and know that the exercise, six mechanisms and other reading are optional. Say: “Explore this resource as you would normally. Think aloud if you are comfortable. I will not explain the concepts during the tasks.” Record elapsed time, first click, wrong turns, hesitations and spontaneous questions; don't direct the participant toward a specific link.
 
 | Task | Proposed criterion |
 | --- | --- |
@@ -20,6 +20,7 @@ Start each person on the homepage. Say: “Explore this resource as you would no
 | Explain what this resource is about in your own words. | Within two minutes; mention changing the work, not just speeding it up. |
 | Explain why 100× faster coding might not yield 10× effectiveness overall. | Correctly identify remaining non-coding effort and distinguish effort from value and time. |
 | Explain when repeated use becomes a compounding relationship. | Within five minutes; describe an earlier investment helping develop a different capability, not just accumulating artifacts or repeated savings. |
+| Identify the end of the introduction and choose a next step, or stop. | Recognizes that the essential lesson is complete; no need to read optional sections in order. |
 | Describe the hypothetical self-service 10× example and its limits. | Identify the bounded class of work, recurring effort, initial investment and quality/customer-cost caveats. |
 | Identify one opportunity in your own work and a small experiment. | Within ten minutes of starting the exercise; name the recurring work, possible redesign, testable evidence and a possible later capability. |
 | Find one relevant deeper article and return to the starting page. | At least four of five participants can do this independently. |

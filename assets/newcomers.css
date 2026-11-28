@@ -96,3 +96,19 @@
 .future-comparison li { font-size: .975rem; }
 @media (max-width: 540px) { .mechanism-toolkit, .future-comparison { grid-template-columns: 1fr; } }
 @media print { .model-presets { display: none !important; } }
+
+/* A clear finish for the essential lesson, followed by independent learning paths. */
+.newcomer-lesson .model-settings { margin: .75rem 0 1rem; padding: .65rem .85rem; }
+.newcomer-lesson .model-settings[open] summary { margin-bottom: .5rem; }
+.newcomer-lesson .model-settings .model-presets { margin-block: .5rem; }
+.newcomer-lesson .lesson-completion { background: var(--wash); border-block: 1px solid var(--line); padding: clamp(1rem, 4vw, 1.75rem); }
+.lesson-completion .eyebrow { margin-bottom: .5rem; }
+.lesson-completion .completion-action { margin-block: 1.25rem .75rem; }
+.lesson-completion .button { color: white; }
+.completion-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem .9rem; }
+.completion-links a { display: flex; align-items: center; min-height: 44px; font-size: .975rem; }
+.optional-learning { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.optional-learning-header { margin-bottom: 1.5rem; }
+.optional-learning-header > p:last-child { color: var(--muted); margin-top: .35rem; }
+@media (max-width: 540px) { .completion-links { grid-template-columns: 1fr; } }
+@media print { .lesson-completion .completion-action, .completion-links, .model-settings { display: none !important; } }
