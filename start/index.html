@@ -36,7 +36,7 @@
         <div class="effort-model" role="group" aria-labelledby="effort-title">
           <h3 id="effort-title">Explore the limits of acceleration</h3>
           <div id="effort-controls" hidden>
-            <div class="model-presets" aria-label="Suggested scenarios"><button type="button" id="try-fast-coding">Try 100× faster coding</button><button type="button" id="try-coding-heavy">Try 80% coding</button><button type="button" id="reset-effort">Reset example</button></div>
+            <div class="model-presets" aria-label="Suggested scenarios"><button type="button" id="try-fast-coding">Try 100× faster coding</button><button type="button" id="try-coding-heavy">Try 80% coding at 100×</button><button type="button" id="reset-effort">Reset example</button></div>
             <div class="effort-control">
               <label for="coding-share">Share of effort spent coding <span class="range-value" id="coding-value" aria-hidden="true">30%</span></label>
               <input id="coding-share" type="range" min="0" max="100" step="5" value="30" aria-describedby="coding-range">
@@ -82,7 +82,7 @@
           <div class="path-row"><div><span>10× faster coding</span><strong>73 h</strong></div><div class="path-track" aria-hidden="true"><span style="width:73%"></span></div></div>
           <div class="path-row path-redesign"><div><span>Safe self-service</span><strong>10 h</strong></div><div class="path-track" aria-hidden="true"><span style="width:10%"></span></div></div>
           <p>Suppose 95 requests can be handled by customers safely, leaving five hours for exceptions and five for upkeep. That would be <strong>10× the outcomes per recurring engineering hour</strong> in this narrow class of work.</p>
-          <figcaption>Hypothetical, not measured. If building self-service took 60 engineering hours, the first 100 requests would cost 70 hours in total. After six batches, the comparison would be 600 hours versus 120: 5× including the investment. Customer effort, quality, security and other costs must also be evaluated. If self-service shifts the burden or creates risk, it may not be an improvement.</figcaption>
+          <figcaption>Hypothetical, not measured. If building self-service took 60 engineering hours, the first 100 requests would cost 70 hours in total. After six batches, 600 hours versus 120 is 5× including the investment, or 3.65× against the faster-coding alternative (438 hours). Customer effort, quality, security and other costs must also be evaluated. If self-service shifts the burden or creates risk, it may not be an improvement.</figcaption>
           <details><summary>What would have to be true?</summary><p>First investigate which requests are genuinely routine. Introduce a narrow interface with permission checks, validation, audit history and a route for exceptions. Compare it with straightforward automation: that may be cheaper and better for customers. Measure actual effort and waiting, adoption, incorrect changes and support burden before expanding. The illustrative 10× is a steady-state engineering-effort result for these requests, not for the whole organization.</p></details>
         </figure>
         <figure class="capability-figure">
@@ -103,8 +103,8 @@
             <li>Earlier deployment capabilities help a team develop a new method for comparing architectures, at lower total cost and the required quality.</li>
           </ol>
           <details><summary>Reveal the answer</summary><p><strong>C.</strong> A describes acceleration. B describes a recurring return. C describes an earlier investment helping develop a different capability. In practice the lower cost and quality still need evidence.</p></details>
-          <p>Now try a different problem: every database migration waits for a specialist. What could remove the wait, and what different capability might the solution enable?</p>
-          <details><summary>Compare your answer</summary><p>A repeatable check that teams can run and interpret could remove the need for a specialist on eligible migrations. That is a useful transformation. If the check and its test environments also reduce the cost of developing a reliable comparison of migration strategies, that could be compounding. Measure both effects, rather than inferring the second from the first.</p></details>
+          <p>Now try a different problem: support repeatedly needs an engineer to reconstruct a failed order. What could remove the wait, and what different capability might the solution enable?</p>
+          <details><summary>Compare your answer</summary><p>A safe, repeatable reconstruction tool that support can run and interpret could remove the need for an engineer on eligible cases. If the retained order histories and replay methods also reduce the cost of developing a way to test alternative order-processing designs, that could be compounding. Measure both effects, rather than inferring the second from the first.</p></details>
         </details>
         <p class="lesson-next"><a class="button" href="#mechanisms">See six ways to change the work</a></p>
       </section>
