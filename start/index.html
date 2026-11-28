@@ -10,6 +10,7 @@
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <link rel="stylesheet" href="../assets/styles.css?v=20261128-newcomers">
   <link rel="stylesheet" href="../assets/adoption.css">
+  <link rel="stylesheet" href="../assets/newcomers.css?v=1">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -24,44 +25,85 @@
     <header>
       <p class="eyebrow">Start here · About five minutes</p>
       <h1>Compounding Engineering<br>in five minutes</h1>
-      <p class="intro">AI makes it possible to prepare software changes much faster. What if we used that opportunity to change the work itself, rather than just speed it up?</p>
+      <p class="intro">AI makes it possible to prepare software changes much faster. The bigger opportunity is to change the work itself and make each improvement help with the next.</p>
     </header>
-    <nav class="adoption-nav" aria-label="On this page"><a href="#idea">The central idea</a><a href="#try">Try it in ten minutes</a><a href="#find-your-path">Find your path</a><a href="#questions">Common questions</a></nav>
-    <article class="adoption-body">
-      <section id="idea">
-        <h2>One request, four possible investments</h2>
-        <p>Imagine a customer asking to change their opening hours. Support raises a ticket, an engineer edits a configuration, somebody reviews it, and the change is released. Consider four things a team could invest in.</p>
-        <ol>
-          <li><strong>Acceleration.</strong> An AI agent prepares the configuration change. The same ticket, review and release are still needed; one step takes less effort.</li>
-          <li><strong>Automation.</strong> A workflow handles ordinary requests within agreed rules and asks a person about exceptions. The team no longer needs to perform every routine step.</li>
-          <li><strong>Transformation.</strong> Customers can change their own opening hours with appropriate permissions and checks. Eligible requests no longer enter the engineering queue. The self-service feature also has costs and must be maintained.</li>
-          <li><strong>Compounding.</strong> The team later wants to let customers manage holiday closures. Its understanding of scheduling rules, permission checks and ways to verify changes might make developing that different capability easier than it would have been otherwise.</li>
-        </ol>
-        <p>That last possibility is important. Using the same automation a hundred times is a recurring return, not by itself compounding. We are looking for a connection between investments: does what we built or learned earlier help us develop a different useful capability, after the work of adapting and maintaining it is counted?</p>
-        <p class="note">These are hypothetical alternatives, not a mandatory sequence or measured results. A simple automation may be the best choice if self-service adds more cost or risk than it removes.</p>
+    <nav class="adoption-nav" aria-label="On this page"><a href="#ten-times">Try the model</a><a href="#idea">Understand compounding</a><a href="#try">Try it with your team</a><a href="#find-your-path">Find your path</a><a href="#questions">Common questions</a></nav>
+    <article class="adoption-body newcomer-lesson">
+      <section id="ten-times" class="learning-step">
+        <p class="eyebrow">Discover · 2 min</p>
+        <h2>What if coding were almost free?</h2>
+        <p>Suppose a team takes 100 hours to deliver a set of outcomes, including 30 hours of coding. Making coding ten times faster saves 27 hours, not 90. Try changing the assumptions.</p>
+        <div class="effort-model" aria-labelledby="effort-title">
+          <h3 id="effort-title">Explore the limits of acceleration</h3>
+          <div id="effort-controls" hidden>
+            <div class="effort-control">
+              <label for="coding-share">Share of effort spent coding <output id="coding-value" for="coding-share">30%</output></label>
+              <input id="coding-share" type="range" min="0" max="100" step="5" value="30" aria-describedby="coding-range">
+              <p id="coding-range" class="range-endpoints"><span>0%</span><span>100%</span></p>
+            </div>
+            <div class="effort-control">
+              <label for="coding-speed">How much faster coding becomes <output id="speed-value" for="coding-speed">10×</output></label>
+              <input id="coding-speed" type="range" min="1" max="100" step="1" value="10" aria-describedby="speed-range">
+              <p id="speed-range" class="range-endpoints"><span>1×</span><span>100×</span></p>
+            </div>
+          </div>
+          <div class="effort-chart" aria-hidden="true">
+            <p>Original effort</p>
+            <div class="effort-bar"><span id="before-coding" class="coding-part" style="width:30%"></span><span id="before-other" class="other-part" style="width:70%"></span></div>
+            <p>With faster coding</p>
+            <div class="effort-bar"><span id="after-coding" class="coding-part" style="width:3%"></span><span id="after-other" class="other-part" style="width:70%"></span></div>
+            <div class="effort-legend"><span><i class="coding-part"></i>Coding</span><span><i class="other-part"></i>Other work</span><span><i class="saved-part"></i>Effort saved</span></div>
+          </div>
+          <p id="effort-breakdown" class="effort-breakdown">Before: 30 hours coding + 70 hours other work. After: 3 hours coding + 70 hours other work.</p>
+          <div class="effort-results" aria-live="off">
+            <div><strong id="effort-remaining">73</strong><span>hours remaining</span></div>
+            <div><strong id="effort-gain">1.37×</strong><span>overall improvement</span></div>
+          </div>
+          <p id="effort-announcement" class="sr-only" role="status"></p>
+          <p class="model-assumption">Illustrative model, not a forecast: same outcomes and quality, unchanged non-coding effort, no extra tool costs. It measures effort, not calendar time or business value.</p>
+        </div>
+        <p><strong>What else would we have to change to approach 10×?</strong> This is why the ambition is about the whole system of engineering, not code output. No general 10× result has been established.</p>
       </section>
-      <section id="ten-times">
-        <h2>Why aim for 10×?</h2>
-        <p>Imagine a change that needs ten hours of total engineering effort, two of which are spent writing code. Even eliminating that coding effort entirely would leave eight hours. The team would get a 1.25× improvement in outcomes per hour on that work, assuming the same outcome and no other costs changed.</p>
-        <p>To go further, we must reconsider what people need to do, what they wait for, and what they can safely delegate. The six mechanisms give us questions to ask, not a formula for multiplying savings:</p>
-        <dl>
-          <dt>Elimination</dt><dd>Can a request, handoff or procedure disappear?</dd>
-          <dt>Autonomy</dt><dd>Can suitable work finish without a person supervising every instance?</dd>
-          <dt>Parallelism</dt><dd>Can work proceed independently instead of waiting for the same person or resource?</dd>
-          <dt>Simplification</dt><dd>Can software or its organization become easier to understand, operate and change?</dd>
-          <dt>Learning</dt><dd>Can investigation help us understand more and make better choices?</dd>
-          <dt>Compounding</dt><dd>Can an investment make the next capability easier to develop?</dd>
-        </dl>
-        <p>The ambition is ten times the effectiveness at delivering valuable software outcomes, with quality and total cost accounted for. Not ten times the code, tickets or pull requests. We have not established a general route to that result.</p>
+      <section id="idea" class="learning-step">
+        <p class="eyebrow">Understand · 3 min</p>
+        <h2>Change the work, then improve what becomes possible</h2>
+        <p>A customer asks to change their opening hours. An engineer edits a configuration, someone reviews it, and the change is released. There are three ways to respond:</p>
+        <div class="response-choices">
+          <article><h3>Acceleration</h3><p>An agent prepares the edit. The workflow remains.</p></article>
+          <article><h3>Automation</h3><p>A workflow handles routine requests and escalates exceptions.</p></article>
+          <article><h3>Transformation</h3><p>Safe self-service removes eligible requests from the engineering queue.</p></article>
+        </div>
+        <figure class="capability-figure">
+          <h3>What does the investment leave behind?</h3>
+          <div class="capability-comparison">
+            <div><p class="eyebrow">Recurring return</p><p><strong>One automation</strong> handles many opening-hours requests.</p><p class="comparison-arrow" aria-hidden="true">↓</p><p class="capability-node">The same capability delivers value again.</p></div>
+            <div><p class="eyebrow">Possible compounding</p><p><strong>Opening-hours self-service</strong> develops scheduling knowledge, permissions and checks.</p><p class="comparison-arrow" aria-hidden="true">↓</p><p class="capability-node">Those investments help develop <strong>holiday-closure controls</strong>.</p></div>
+          </div>
+          <figcaption>Hypothetical examples. Compounding is a relationship between investments, not a fourth way of responding to a request.</figcaption>
+        </figure>
+        <p>Repeated use is valuable. Compounding is a stronger claim: an earlier investment makes a different useful capability easier to develop, after adaptation and upkeep are counted. Automation and transformation can both contribute.</p>
+        <details class="knowledge-check">
+          <summary>Check your understanding</summary>
+          <p>Which of these is evidence of compounding?</p>
+          <ol type="A">
+            <li>An AI agent writes code ten times faster.</li>
+            <li>A deployment tool saves two hours on each release.</li>
+            <li>Earlier deployment capabilities help a team develop a new method for comparing architectures, at lower total cost and the required quality.</li>
+          </ol>
+          <details><summary>Reveal the answer</summary><p><strong>C.</strong> A describes acceleration. B describes a recurring return. C describes an earlier investment helping develop a different capability. In practice the lower cost and quality still need evidence.</p></details>
+        </details>
+        <p class="lesson-next"><a class="button" href="#try">Find an opportunity in your own work</a></p>
       </section>
-      <section id="how">
-        <h2>Change how engineering happens</h2>
-        <p>A team needs ways to investigate questions as well as ways to deliver understood changes. We call those roles a <strong>software farm</strong> and a <strong>software factory</strong>. The farm might ask why engineers keep intervening in opening-hours changes. The factory might implement and verify a proposed improvement. The roles can be performed by the same team, with people retaining the decisions that need judgment.</p>
-        <p>What we retain from that work—understanding, checks, tools, methods and architecture—is engineering capital. It matters when people can use it in new situations, not simply when it has been recorded. Learning what does not work is part of the investment, too.</p>
-        <p>You now have enough to start. The <a href="../foundations.html">foundations</a> develop these distinctions in more detail, and the <a href="../evidence.html">evidence guide</a> separates research, published experience and hypotheses.</p>
+      <section id="how" class="learning-step">
+        <details>
+          <summary>Go deeper: what could engineering look like?</summary>
+          <p>Imagine a team where routine scheduling changes can be safely delivered without waiting for a specialist. Engineers spend more time investigating unmet customer needs, comparing possible designs and removing the causes of recurring exceptions. A reliable way to compare designs might make a previously impractical service replacement worth investigating. This is a proposed future, not an account of measured results.</p>
+          <p>We call continuing investigation a <strong>software farm</strong> and delivery of sufficiently understood work a <strong>software factory</strong>. These are roles, not necessarily separate departments. What the team learns or builds—understanding, tests, tools, methods and architecture—is <strong>engineering capital</strong>. Retaining it is useful only when it helps people act in later work.</p>
+          <p>Six mechanisms can help change the work: elimination, autonomy, parallelism, simplification, learning and compounding. They are questions to investigate, not a formula for multiplying savings. Explore <a href="overview.html#ambition">the six mechanisms</a>, <a href="overview.html#operating-models">farms and factories</a>, or <a href="../foundations.html">the foundations</a>.</p>
+        </details>
       </section>
-      <section id="try">
-        <p class="eyebrow">Ten-minute team exercise</p>
+      <section id="try" class="learning-step">
+        <p class="eyebrow">Apply · 10-minute team exercise</p>
         <h2>Find one opportunity in your own work</h2>
         <p>Choose a recurring piece of work that takes time away from a valuable outcome. Use a recent real example, not an imagined perfect future. Write down short answers to these three questions; paper or an existing team document is enough.</p>
         <ol>
@@ -70,7 +112,7 @@
           <li><strong>What else could this make possible?</strong> Name one different capability the investment might help you develop. For example: comparing two migration strategies under realistic workloads.</li>
         </ol>
         <p>Before committing, choose a small experiment. Record current effort, waiting, errors and the required quality; decide what evidence would justify continuing, revising or stopping. The first improvement can be worthwhile even if the second never materializes.</p>
-        <p><a class="text-link" href="../adoption/investment-canvas.html">Plan an experiment with the worksheet</a></p>
+        <p><a class="text-link" href="../adoption/investment-canvas.html">Take the next step: plan an experiment</a></p>
         <p>For more examples and measurement ideas, see <a href="../adoption/experiments.html">experiments to adapt</a>. For organizational decisions about ownership, funding and learning, read the <a href="../adoption/">team guide</a>.</p>
       </section>
       <section id="find-your-path">
@@ -82,7 +124,7 @@
           <dt>We spend too much time waiting for another team.</dt><dd>Try the <a href="../examples/coordination-avoidance.html">coordination comparison</a>. Identify what shared resource or decision prevents independent work, and what would make delegation safe.</dd>
           <dt>We fix the same kinds of failures over and over.</dt><dd>Try <a href="../examples/two-deliveries-one-payment.html">Two deliveries. One payment.</a> Identify an incident case you could preserve and use to investigate a later change.</dd>
           <dt>We have many tools, but little evidence that we are becoming more capable.</dt><dd>Read <a href="../foundations.html#compounding">What, exactly, is compounding?</a> Name a later investment an existing capability could help and consider how you would test that connection.</dd>
-          <dt>We want to reorganize engineering around investigation and delivery.</dt><dd>Read <a href="../#operating-models">Software farms and software factories</a>, then the <a href="../adoption/first-twelve-weeks.html">first twelve weeks</a>. Choose one question and identify who can act on the answer.</dd>
+          <dt>We want to reorganize engineering around investigation and delivery.</dt><dd>Read <a href="overview.html#operating-models">Software farms and software factories</a>, then the <a href="../adoption/first-twelve-weeks.html">first twelve weeks</a>. Choose one question and identify who can act on the answer.</dd>
         </dl>
         <p>Explore the <a href="../#collections">four companion collections</a> when you want to go deeper into software design, organization and specific patterns.</p>
       </section>
@@ -99,13 +141,13 @@
       </section>
       <section class="next-page" aria-labelledby="next-title">
         <h2 id="next-title">Keep going</h2>
-        <p>Read <a href="../paths/">Paths towards 10×</a> for different routes from recurring work to new capabilities, or <a href="../foundations.html">the foundations</a> to understand the theory behind them.</p>
-        <p><a class="button" href="../paths/">Explore paths towards 10×</a></p>
+        <p>Explore <a href="../paths/">Paths towards 10×</a> for alternative ways to redesign work, or <a href="../foundations.html">the foundations</a> to understand the distinctions in depth.</p>
       </section>
     </article>
   </main>
   <footer class="site-footer">
     <div class="shell footer-inner"><div><a class="footer-brand" href="../">Compounding Engineering</a><p>A growing collection of essays, patterns and things to try.</p></div><nav aria-label="About this project"><a href="https://github.com/grove/compounding-engineering">Source &amp; suggestions</a><a href="https://github.com/grove/compounding-engineering/blob/main/LICENSE">Apache 2.0</a></nav></div>
   </footer>
+  <script src="../assets/newcomers.js?v=1" defer></script>
 </body>
 </html>
