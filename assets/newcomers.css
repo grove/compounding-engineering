@@ -68,3 +68,31 @@
   .effort-model { padding: 1rem; }
 }
 @media print { .effort-control, .lesson-next { display: none !important; } }
+
+/* Guided examples, comparison and practical toolkit. */
+.model-presets { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: .75rem 1rem; }
+.model-presets button { min-height: 44px; padding: .4rem .7rem; border: 1px solid var(--green); background: var(--paper); color: var(--green); font-size: .875rem; text-align: left; }
+.model-presets button:hover { background: var(--wash); }
+.effort-model .effort-ceiling { font-size: .975rem; font-weight: 600; margin-block: 1rem; }
+.positive-path { margin-block: 1.5rem; padding: clamp(1rem, 4vw, 1.6rem); border: 1px solid var(--line); background: var(--white); }
+.positive-path h3 { margin-top: 0; }
+.scenario-caption, .positive-path .scenario-caption { font-size: .875rem; color: var(--muted); }
+.path-row { margin-block: .9rem; }
+.path-row > div:first-child { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .75rem; font-size: .975rem; }
+.path-row strong { font-variant-numeric: tabular-nums; }
+.path-track { height: 1.2rem; background: var(--wash); border: 1px solid var(--line); margin-top: .3rem; }
+.path-track span { display: block; height: 100%; background: #a3b4a4; }
+.path-redesign .path-track span { background: var(--green); }
+.positive-path figcaption { color: var(--muted); font-size: .875rem; margin-top: 1rem; }
+.positive-path details { margin-bottom: 0; }
+.mechanism-toolkit { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .75rem; }
+.mechanism-toolkit > div { background: var(--white); border-top: 2px solid var(--line); padding: .75rem; }
+.mechanism-toolkit dt { color: var(--green); font-size: .875rem; text-transform: uppercase; letter-spacing: .04em; margin-top: 0; }
+.mechanism-toolkit dd { font-size: .975rem; }
+.future-comparison { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .75rem; margin-block: 1rem; }
+.future-comparison > div { background: var(--white); border: 1px solid var(--line); padding: .75rem; }
+.future-comparison h3 { margin: 0 0 .5rem; font-size: 1.2rem; }
+.future-comparison ul { margin-block: .5rem 0; }
+.future-comparison li { font-size: .975rem; }
+@media (max-width: 540px) { .mechanism-toolkit, .future-comparison { grid-template-columns: 1fr; } }
+@media print { .model-presets { display: none !important; } }
