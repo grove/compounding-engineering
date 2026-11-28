@@ -6,7 +6,7 @@ The site is at [grove.github.io/compounding-engineering](https://grove.github.io
 
 ## Where to start
 
-- [Compounding Engineering in five minutes](https://grove.github.io/compounding-engineering/start/) introduces the central idea through one example, with a short team exercise, problem-based reading paths and common questions.
+- [Compounding Engineering in five minutes](https://grove.github.io/compounding-engineering/start/) introduces the central idea through an interactive effort model and a visual example, with a short team exercise, problem-based reading paths and common questions. [The full overview](https://grove.github.io/compounding-engineering/start/overview.html) connects the ideas and companion collections.
 - [Where could 10× come from?](https://grove.github.io/engineering-that-compounds/essays/where-could-10x-come-from.html) develops the six mechanisms of transformation and their interactions.
 - [Paths towards 10×](https://grove.github.io/compounding-engineering/paths/) compares possible routes from recurring work to different ways of organizing engineering.
 - [When every customer needs an integration](https://grove.github.io/compounding-engineering/paths/customer-integrations.html) follows a hypothetical team through rejected designs, product decisions, independent delivery and a later capability.
@@ -20,7 +20,7 @@ The [coordination comparison](https://grove.github.io/compounding-engineering/ex
 
 ## Beyond the software factory
 
-[The reading path](https://grove.github.io/compounding-engineering/#beyond-the-software-factory) connects four essays about organizing engineering when implementation becomes less expensive:
+[The reading path](https://grove.github.io/compounding-engineering/start/overview.html#beyond-the-software-factory) connects four essays about organizing engineering when implementation becomes less expensive:
 
 - [Managing abundant execution and scarce judgment](https://grove.github.io/reimagining-software-engineering/essays/managing-abundant-execution-and-scarce-judgment.html) — When implementations arrive faster than people can evaluate them, find out which decisions need attention and which can proceed under established authority.
 - [How to operate a software farm](https://grove.github.io/reimagining-software-engineering/essays/how-to-operate-a-software-farm.html) — Choose a small number of consequential questions, give investigations access to the problem and connect findings to the people who can act.
