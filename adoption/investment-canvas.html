@@ -22,15 +22,15 @@
     </div>
   </header>
   <main id="main" class="adoption-page" tabindex="-1">
-    <header><p class="eyebrow">Engineering transformation worksheet</p><h1>Work through<br>one investment</h1><p class="intro">Choose a constraint worth removing. Design a different way to deliver the outcome, then test whether it works.</p></header>
+    <header><p class="eyebrow">Engineering transformation worksheet</p><h1>Work through<br>one investment</h1><p class="intro">Pick a problem that keeps getting in the way. Work out how you could approach it differently, then plan a test.</p></header>
     <nav class="adoption-nav" aria-label="Adoption guide"><a href="index.html">Start here</a><a href="investing.html">Investing</a><a href="investment-canvas.html" aria-current="page">Worksheet</a><a href="patterns.html">Organizational patterns</a><a href="first-twelve-weeks.html">The first twelve weeks</a><a href="experiments.html">Experiments</a></nav>
     <article class="adoption-body">
       <section>
         <h2>Enough detail to make a decision</h2>
-        <p>Use this for a bet that needs a planning conversation. A small fix inside an ordinary task can stay small. The questions are prompts, so leave out what you do not need and copy the note into the issue you already use.</p>
-        <p>The distant tenfold ambition gives this experiment a purpose: learn how to change the work and make later capability development easier.</p>
-        <p>Follow the work from the initial need to a useful result. Which steps can disappear? Which can run automatically? What would a different interface, decision rule or division of work make possible? <a href="https://grove.github.io/engineering-that-compounds/essays/automating-the-work-of-engineering.html">Automating the work of engineering</a> develops these questions beyond the time spent writing code.</p>
-        <p>Your entries stay in this page and are not sent anywhere. Copy them before leaving; this worksheet does not save a draft.</p>
+        <p>Use this worksheet when an investment needs a planning conversation. Don't turn a small fix into a separate project. Answer the questions that help you think through the change and copy your notes into the issue you already use.</p>
+        <p>You don't need to solve the whole 10× challenge here. Use this experiment to learn what changes the work and whether that could help with a later investment.</p>
+        <p>Follow the work from the initial need to a useful result. Which steps could you remove or automate? Could a different interface, a clearer decision rule or a different division of responsibilities change what your team can do? <a href="https://grove.github.io/engineering-that-compounds/essays/automating-the-work-of-engineering.html">Automating the work of engineering</a> develops these questions beyond the time spent writing code.</p>
+        <p>Your answers stay on this page and aren't sent anywhere. The worksheet doesn't save drafts, so copy your answers before you leave.</p>
         <details class="worked-example">
           <summary>Read a worked example</summary>
           <p>This hypothetical product team waits for a platform engineer to prepare and later remove a preview environment for each experiment. The proposed change removes that request queue: eligible branches receive an isolated environment automatically, with a cost limit and an expiry. Existing deployment templates and synthetic data provide a starting point.</p>
@@ -44,22 +44,22 @@
         <form id="investment-form">
           <div class="worksheet-field">
             <label for="investment-outcome">What valuable outcome should become possible?</label>
-            <p id="outcome-help">Name who benefits, what they can accomplish and the conditions it covers. Describe the result beyond the automated task.</p>
+            <p id="outcome-help">Who benefits, and what will they be able to accomplish? Include the conditions and limits. Describe what improves beyond the task itself.</p>
             <textarea id="investment-outcome" name="outcome" rows="3" aria-describedby="outcome-help" placeholder="A product team can complete an eligible experiment without waiting for a platform engineer to prepare and remove its preview environment."></textarea>
           </div>
           <div class="worksheet-field">
             <label for="investment-obstacle">What constrains that outcome today?</label>
-            <p id="obstacle-help">Follow a recent case through waiting, decisions, execution and follow-up. Name another plausible cause and any step or handoff that could disappear.</p>
+            <p id="obstacle-help">Think through a recent case, including waits, decisions, the work itself and follow-up. What else might explain the problem? Which steps or handoffs could go away?</p>
             <textarea id="investment-obstacle" name="obstacle" rows="3" aria-describedby="obstacle-help"></textarea>
           </div>
           <div class="worksheet-field">
             <label for="investment-existing">What can you already use?</label>
-            <p id="existing-help">Include people's understanding and judgment, agreed decisions, interfaces, automation and access. What would need adapting before people or agents could use them independently?</p>
+            <p id="existing-help">Consider what people already know, decisions you've made, interfaces, automation and access. What would you have to adapt before people or agents could use these independently?</p>
             <textarea id="investment-existing" name="existing" rows="3" aria-describedby="existing-help"></textarea>
           </div>
           <div class="worksheet-field">
             <label for="investment-bet">How will the work change?</label>
-            <p id="bet-help">Specify what you will remove, redesign or automate in one bounded experiment. What starts the work, what lets it finish, and which exceptions still need a person?</p>
+            <p id="bet-help">What will you remove, redesign or automate in this experiment? What starts the work, how do you know when it is finished, and which exceptions still need a person?</p>
             <textarea id="investment-bet" name="bet" rows="3" aria-describedby="bet-help"></textarea>
           </div>
           <fieldset class="worksheet-purpose">
@@ -70,22 +70,22 @@
           </fieldset>
           <div class="worksheet-field">
             <label for="investment-evidence">What result would change your mind?</label>
-            <p id="evidence-help">State a prediction and an observation that could disprove it. Compare outcomes and surprises, then retain or revise the explanation. Measure time, quality, total human attention and economic cost, including failed attempts, upkeep and work shifted to others.</p>
+            <p id="evidence-help">What do you expect to happen, and what would prove your prediction wrong? Compare the result with your prediction, including any surprises, and update your explanation if necessary. Measure time, quality, total human attention and economic cost, including failed attempts, upkeep and work shifted to others.</p>
             <textarea id="investment-evidence" name="evidence" rows="4" aria-describedby="evidence-help"></textarea>
           </div>
           <div class="worksheet-field">
             <label for="investment-next">What could the next investment inherit?</label>
-            <p id="next-help">Name a later capability, the understanding and tools it could inherit, and how recovered capacity could help build it. Who must be able to apply the learning, and what changed assumptions would require revisiting it? An immediate return can still be enough.</p>
+            <p id="next-help">What different capability could you develop later? Which knowledge and tools from this work might help, and how might you use any time you save? Who must be able to apply the learning, and what changed assumptions would require revisiting it? An immediate return can still be enough.</p>
             <textarea id="investment-next" name="next" rows="3" aria-describedby="next-help"></textarea>
           </div>
           <div class="worksheet-field">
             <label for="investment-budget">Who needs time, and what will it cost?</label>
-            <p id="budget-help">Name the owner, users and authority to change the workflow. Include build, adoption, oversight, compute, upkeep and the work displaced.</p>
+            <p id="budget-help">Who will own and use the capability, and who can authorize changes to the workflow? Include build time, adoption, oversight, compute, upkeep and the work you would postpone.</p>
             <textarea id="investment-budget" name="budget" rows="4" aria-describedby="budget-help"></textarea>
           </div>
           <div class="worksheet-field">
             <label for="investment-review">When will you keep, change or stop it?</label>
-            <p id="review-help">Set a review trigger and a date in case the expected work never arrives. Say what would justify stopping.</p>
+            <p id="review-help">When will you review the experiment? Set a date in case the expected work doesn't come up. What would make you stop?</p>
             <textarea id="investment-review" name="review" rows="3" aria-describedby="review-help"></textarea>
           </div>
           <div class="worksheet-actions" id="worksheet-actions" hidden>
@@ -102,7 +102,7 @@
       </section>
       <section>
         <h2>Come back after the workflow runs</h2>
-        <p>Add observations and surprises beside the prediction. Was the outcome achieved, and does the explanation of the constraint still hold? Retain or revise it before deciding what to keep, simplify, repair or retire. <a href="https://grove.github.io/engineering-that-compounds/essays/compounding-learning.html">Compounding learning</a> follows this investigation through to later use.</p>
+        <p>Add observations and surprises beside the prediction. Did the outcome improve? Was your explanation of what held the work back correct? Retain or revise it before deciding what to keep, simplify, repair or retire. <a href="https://grove.github.io/engineering-that-compounds/essays/compounding-learning.html">Compounding learning</a> follows this investigation through to later use.</p>
         <p>Keep the evidence, conditions and understanding needed to apply the lesson. Let another person or team try it on real work, and name who will revisit it when assumptions change. If a later capability is built, record what it inherited, what had to be learned or added, and where recovered capacity went. That is where the <a href="../foundations.html#compounding">compounding claim</a> can be tested. A stored explanation alone does not show that anyone has learned.</p>
       </section>
       <p class="next-page"><a class="button" href="first-twelve-weeks.html">Follow the investment through ordinary work</a></p>
