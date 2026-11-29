@@ -33,10 +33,10 @@
     <article class="adoption-body">
       <section>
         <h2>Change the system that does the work</h2>
-        <p>Suppose an orders team has learned how to detect a dangerous database lock before shipping a migration. Its specialist still has to join every billing migration review, because billing cannot run or interpret the check. The product manager has a deadline. The specialist has other work waiting. And the plan to improve the handoff keeps slipping into next quarter.</p>
-        <p>We could help the specialist prepare reviews faster. Or we could give the billing team a way to check ordinary migrations itself. A different service boundary might remove the dependency entirely. Given the capabilities available today, how would we choose to do this work?</p>
-        <p>Compounding Engineering makes room for these kinds of changes as part of ordinary engineering. Someone needs the authority to redesign a workflow, especially when one team pays for an improvement that will benefit another. This guide shows how to bring those decisions into engineering and product planning. Its examples are hypothetical; we haven't measured the savings they describe.</p>
-        <p>The long-term ambition is tenfold effectiveness in delivering valuable outcomes, accounting for quality and total cost. Start by changing a workflow and learning what happens. Then look at whether the understanding, tools and methods you've gained can help you develop another capability.</p>
+        <p>Suppose the orders team knows how to detect a dangerous database lock before releasing a migration. But billing cannot run or interpret the check, so it needs the orders specialist at every review. Both teams have deadlines. Fixing the handoff keeps slipping into next quarter.</p>
+        <p>The specialist could prepare reviews faster. Billing could learn to check ordinary migrations itself. A different service boundary might remove the dependency entirely. Which change is worth funding?</p>
+        <p>The problem is as much about planning as technology. One team has to make time for work that benefits another, and someone has to authorize the new way of working. This guide brings those decisions into ordinary product and engineering planning, using hypothetical examples rather than measured results.</p>
+        <p>Start with one workflow. Find out if the change helps and whether the knowledge and tools from it could help develop the next capability. That is a practical first step towards tenfold effectiveness.</p>
         <p>Start with <a href="https://grove.github.io/engineering-that-compounds/essays/organizations-that-improve-with-age.html">Organizations that improve with age</a> for why lessons fail to travel, and <a href="https://grove.github.io/engineering-that-compounds/essays/engineering-capital.html">Engineering capital</a> for what is worth retaining.</p>
       </section>
       <section id="redesign-the-work">
@@ -54,19 +54,19 @@
         <h2>Give investigation and delivery different jobs</h2>
         <p>A <strong>software farm</strong> continuously investigates the software and its operation: recurring incidents, expensive handoffs, unused features and opportunities to simplify. It develops evidence and experiments. Its useful result may be a decision to remove work or leave the software alone. <a href="https://grove.github.io/software-that-improves-with-age/essays/continuous-cultivation-of-software.html">Continuous cultivation of software</a> develops this investigative role.</p>
         <p>A <strong>software factory</strong> takes work with a clear outcome through implementation, verification, release and follow-up, automating the routine path within an agreed scope. People set direction and acceptance criteria, resolve exceptions and improve the machinery. The aim is to reduce how often a person must start, coordinate or rescue the same procedure.</p>
-        <p>Existing teams and tools can serve both roles. If the factory keeps needing the same intervention, the farm has a useful question to investigate. Its findings might suggest a simpler delivery workflow. You don't need separate departments to do this. Start with one useful loop, such as investigating recurring update failures and using the result to improve the update workflow.</p>
-        <p>Agree on who owns the work, what it may cost, what evidence you need and when to stop. Hold proposed improvements to the same standard. To find out whether the investment compounds, look at whether the knowledge and tools made a later capability cheaper or more effective to develop.</p>
+        <p>One team can do both jobs. If its update workflow keeps failing for the same reason, investigate why and use the findings to fix the workflow. That's a small example of a farm improving a factory.</p>
+        <p>Give the investigation an owner, a budget and a stopping point. Set evidence standards for its proposed changes too.</p>
       </section>
       <section>
         <h2>Five decisions in ordinary planning</h2>
         <ol>
-          <li><strong>Identify.</strong> Follow recent work to an outcome somebody values. Find the suspected limiting condition, including waits for decisions or other teams. Question whether the blocked activity needs to exist. <a href="https://grove.github.io/engineering-that-compounds/essays/what-would-ten-times-look-like.html">What would ten times look like?</a> develops the focusing exercise.</li>
-          <li><strong>Invest.</strong> Compare removal, redesign and automation with using existing capacity better. Agree on the smallest useful experiment, its budget, displaced work, owner and quality bar.</li>
-          <li><strong>Learn.</strong> Predict what will change, follow the outcome and investigate surprises. Revise the explanation or decision when the evidence requires it. Count human interventions, work removed, total cost, bypasses and repairs.</li>
-          <li><strong>Develop and transfer.</strong> Turn a useful lesson into understanding and a capability others can use. When another team has the same problem, give a named receiver time to try it in its own context. Do not mandate reuse merely because the first team liked it.</li>
-          <li><strong>Reallocate.</strong> Decide whether to keep, shrink or retire the investment, where the constraint now sits, and what genuinely recovered capacity should be used for.</li>
+          <li><strong>Identify.</strong> Follow a recent example from need to outcome. Where did it get stuck, and could the blocked step be unnecessary? <a href="https://grove.github.io/engineering-that-compounds/essays/what-would-ten-times-look-like.html">What would ten times look like?</a> develops the focusing exercise.</li>
+          <li><strong>Invest.</strong> Compare removing, redesigning or automating the work with using existing capacity better. Agree on an experiment, its budget, owner, quality bar and the work it displaces.</li>
+          <li><strong>Learn.</strong> Predict what will change and compare with what actually happens. Count interventions, work removed, total cost, bypasses and repairs. Update your explanation if the evidence contradicts it.</li>
+          <li><strong>Develop and transfer.</strong> Turn the lesson into something colleagues can use. If another team faces the same problem, give someone there time to learn the reasoning and adapt the capability. Don't mandate reuse before it proves useful.</li>
+          <li><strong>Reallocate.</strong> Decide whether to keep, shrink or retire the investment. Find the next bottleneck and decide where to spend any time genuinely freed up.</li>
         </ol>
-        <p>An improvement that saves time repeatedly may already be worth maintaining. If you want to know whether it compounds, follow a different capability the team develops later. Did the earlier work help? Track that benefit separately from local savings and improvements across the whole workflow.</p>
+        <p>If the team later develops a different capability, record how much the earlier work helped. Keep that separate from recurring savings and improvements across the workflow.</p>
       </section>
       <section>
         <h2>Who needs to be involved?</h2>
@@ -114,9 +114,9 @@
       </section>
       <section>
         <h2>Start with one workflow</h2>
-        <p>Tenfold effectiveness is a big ambition. A change to one workflow is a reasonable place to begin. An engineer can remove a recurring manual step within existing authority. A team can redesign a workflow and observe its use. A neighboring team can test transfer if the need is real. Organization-wide policy or infrastructure needs stronger evidence, funding, ownership and an exception path. These are scopes, not maturity levels.</p>
+        <p>An engineer can remove a recurring manual step within existing authority. A team can try a new workflow. A neighboring team can adapt it if it has the same problem. Organization-wide changes need stronger evidence, funding, ownership and an exception path. Expand only as far as the problem and evidence justify.</p>
         <p>If management won't set aside time for the work, choose a first experiment that's small, inexpensive and useful to your own team. Do not ask people to work unpaid evenings to prove that improvement matters. Escalate a repeated organizational constraint with concrete examples; a local tool cannot fix every incentive.</p>
-        <div class="note"><p><strong>What not to adopt:</strong> a mandatory compounding pass on every task, a capital quota, an AI usage target, a tenfold delivery promise tied to a fixed date or a standing improvement committee. Each new practice has its own carrying cost.</p></div>
+        <div class="note"><p><strong>What not to adopt:</strong> a mandatory compounding pass on every task, a capital quota, an AI usage target, a tenfold delivery promise tied to a fixed date or a standing improvement committee. All of these would create work of their own.</p></div>
         <p>Use the <a href="first-twelve-weeks.html">twelve-week playbook</a> with one team, or read <a href="investing.html">how to fund and protect the investment</a> if a promising local improvement keeps being postponed. The <a href="patterns.html">organizational patterns</a> address the friction that appears when the work crosses boundaries.</p>
       </section>
       <p>For more substantial changes, explore <a href="experiments.html">five candidate transformation experiments</a> and use the experiment record to capture both the outcome and what it makes possible next.</p>

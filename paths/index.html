@@ -24,7 +24,7 @@
     <header>
       <p class="eyebrow">Explore the possibilities</p>
       <h1>Paths towards 10×</h1>
-      <p class="intro">Start with an improvement that solves a problem today. It might also make something possible that your team couldn't afford to try before.</p>
+      <p class="intro">Explore ways to tackle recurring engineering work, and what each might make possible next.</p>
     </header>
     <nav class="adoption-nav" aria-label="Paths towards 10×">
       <a href="./" aria-current="page">Choosing a path</a>
@@ -35,8 +35,8 @@
       <section id="starting-point">
         <h2>Start where the work is stuck</h2>
         <p>A team automates its releases and discovers that the longest wait is now for customer decisions. Its next investment might be in understanding what customers need. Another team already knows what to build but spends most of its time repairing changes that cross a poorly understood service boundary.</p>
-        <p>Those teams need different approaches. You can set a direction without knowing every step: make a change, see what improves and what still holds you back, and use that information to choose what to try next.</p>
-        <p>Each of the routes below starts with a familiar problem and suggests a way to tackle it, along with reasons to continue or stop. Choose the one that resembles your team's situation. You don't need to work through them in order. The <a href="../foundations.html">foundations</a> explain the underlying distinctions; the <a href="../adoption/">adoption guide</a> covers how to make and sustain an investment.</p>
+        <p>Those teams need different investments. Fixing one bottleneck may expose another; you won't know the whole route in advance.</p>
+        <p>Choose the route that resembles your team's situation. These are alternatives to investigate, not stages to complete. The <a href="../foundations.html">foundations</a> explain the underlying distinctions; the <a href="../adoption/">adoption guide</a> covers how to make and sustain an investment.</p>
       </section>
       <section id="routes">
         <h2>Four places a route might begin</h2>
@@ -67,24 +67,24 @@
         <p>Follow this route through <a href="customer-integrations.html#shared-capacity">the integration case</a>, try the <a href="../examples/coordination-avoidance.html">synthetic comparison</a>, and choose a <a href="../adoption/experiments.html#coordination-experiment">bounded experiment</a>. This is a proposed route through several of the six mechanisms, not a seventh mechanism or an established result.</p>
       </section>
       <section id="next-step">
-        <h2>Choose a next step with more than one possible future</h2>
+        <h2>Keep your next options open</h2>
         <p>Suppose the integration team is choosing between a faster adapter generator and a set of agreed business scenarios. The generator could reduce an immediate cost. The scenarios might also reveal that several adapters should disappear, help assess a new interface and support a later migration. Those possible uses give the second investment value, provided they are plausible enough to test.</p>
-        <p>What could your next investment reuse, and what would you still have to learn or build? An isolated test environment cannot settle a missing business decision. Examples don't tell you whether cases you haven't considered are safe. Write down what each proposed change depends on so you can spot assumptions you haven't tested.</p>
-        <p>Prefer an early investment that answers an important question or serves several credible next steps. That leaves room to change direction. There is little value in constructing a large delivery platform to support a product model that customers may reject.</p>
-        <p>Look one step ahead instead of drawing an entire roadmap. Once a change is in use, ask what now limits the outcome and which questions you can afford to investigate. Sometimes that means removing a tool or process you built to address the old bottleneck.</p>
+        <p>What could the next investment build on, and what would still need new work? An isolated test environment cannot settle a missing business decision. Examples don't establish safety for cases they don't cover. Name the untested assumptions.</p>
+        <p>An early investment should answer an important question or help with several plausible next steps. Don't build a delivery platform for a product model that customers might reject.</p>
+        <p>Look one step ahead. Once a change is in use, see what limits the outcome now and which questions have become affordable. You may be able to retire a tool that addressed the old bottleneck.</p>
       </section>
       <section id="ambition">
-        <h2>Let the ambition expose a ceiling</h2>
-        <p>If routine review takes half the effort, even eliminating all the other work would only halve the total. Working backwards from 10× helps us see which limits matter. We may need to rethink what is being reviewed, who decides or how the product is designed.</p>
+        <h2>Check what still limits you</h2>
+        <p>If routine review takes half the effort, making everything else free would only halve the total. To get further, you would have to rethink what is being reviewed, who decides or how the product is designed.</p>
         <p>Some limits will remain. A customer may need time to decide what service to offer, regardless of how quickly software can be built. Some outcomes depend on scarce expertise or physical processes. Discovering those limits helps distinguish a promising engineering transformation from an implausible promise.</p>
         <p>Sometimes the most valuable outcome is doing different work altogether. An investigation that used to be too expensive might help avoid a bad product decision. A simpler product could meet a need without ten separate changes. Counting tasks won't capture those benefits, so describe what actually improved.</p>
         <p><a href="https://grove.github.io/reimagining-software-engineering/">Reimagining software engineering</a> follows this question beyond existing ways of working. Its opening essays consider organizing teams around questions, comparing alternative solutions before choosing one, and providing useful software with a planned end date.</p>
       </section>
       <section id="evidence">
         <h2>Keep enough evidence to change direction</h2>
-        <p>Follow the work beyond the point where a change ships. Count preparation, failed attempts, customer effort, review, compute and upkeep as well as the work you removed. Check whether the mix of work changed: a workflow that accepts only easy cases may look faster while leaving the difficult ones untouched.</p>
-        <p>To find out whether a capability is compounding, follow a later investment closely. What did the team already have, and what did it still need to adapt, learn or repair? A tool that saves work repeatedly provides a recurring return. To support the stronger claim, show how it helped the team develop something new.</p>
-        <p>The <a href="../adoption/experiments.html#evidence-record">existing experiment record</a> is enough to begin. Write a prediction before the work, add what happened and record the decision it changed. A route that turns out to be unhelpful belongs in that record too.</p>
+        <p>Follow the work beyond release. Include preparation, failures, customer effort, review, compute and upkeep. Check the mix of work too: accepting only easy cases can make a workflow look faster while leaving the hard ones untouched.</p>
+        <p>For compounding, follow a later investment. What could the team use as it stood, what needed adapting, and what did it learn or build from scratch? Show whether the earlier work reduced the cost or improved the quality of developing the new capability.</p>
+        <p>The <a href="../adoption/experiments.html#evidence-record">existing experiment record</a> is enough to begin. Write a prediction, record what happened and note the decision it changed. Include unsuccessful attempts.</p>
       </section>
       <p class="next-page"><a class="button" href="customer-integrations.html">Follow a worked transformation</a></p>
     </article>

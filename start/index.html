@@ -25,14 +25,14 @@
     <header>
       <p class="eyebrow">Start here · Three ideas in five minutes</p>
       <h1>Compounding Engineering<br>in five minutes</h1>
-      <p class="intro">AI can help us write and change software much faster. But how much would that actually improve engineering? We'll look at where the time goes, then follow a simple example to see how changing the work could take us further.</p>
+      <p class="intro">Getting AI to write code faster is useful. The bigger opportunity is to remove work we no longer need and make the next improvement easier to achieve. Start with the numbers, then follow a missing order.</p>
     </header>
     <nav class="adoption-nav" aria-label="Introduction"><a href="#ten-times">1. Faster coding</a><a href="#idea">2. Change the work</a><a href="#compounding">3. Compound</a><a href="#introduction-complete">Next steps</a></nav>
     <article class="adoption-body newcomer-lesson" aria-label="Five-minute introduction">
       <section id="ten-times" class="learning-step">
         <p class="eyebrow">1 of 3 · Acceleration</p>
         <h2>What if coding were almost free?</h2>
-        <p>Think about the last change you worked on. How much time did you actually spend writing code? Suppose it was 30 hours out of 100. If coding became ten times faster, you'd save 27 hours. The other 70 hours would stay the same. Try speeding up the coding even more.</p>
+        <p>Think about a recent change. Suppose you spent 30 of 100 engineering hours writing code. At ten times the coding speed, those 30 hours become three. The other 70 stay put. Move the slider to see what even faster coding would save.</p>
         <div class="effort-model" role="group" aria-labelledby="effort-title">
           <h3 id="effort-title">Try the limits of faster coding</h3>
           <div id="effort-controls" hidden>
@@ -65,14 +65,14 @@
           </div>
           <p class="effort-ceiling" id="effort-ceiling">Even if coding took no time, the remaining 70 hours would limit the improvement to 1.43×.</p>
           <p id="effort-announcement" class="sr-only" role="status"></p>
-          <p class="model-assumption">This example assumes the same outcomes and quality, the same amount of other work and no extra tool costs. It compares engineering hours, not calendar time or business value.</p>
+          <p class="model-assumption">Assumes equal outcomes and quality, unchanged non-coding effort and no added tool costs. This measures engineering hours, not elapsed time or value.</p>
         </div>
-        <p><strong>If most of the effort lies elsewhere, what would it take to reduce that too?</strong></p>
+        <p><strong>What if we could eliminate some of those other 70 hours?</strong></p>
       </section>
       <section id="idea" class="learning-step">
         <p class="eyebrow">2 of 3 · Transformation</p>
         <h2>What if we removed the work?</h2>
-        <p>Imagine an online shop where orders sometimes go missing. Each time it happens, support asks an engineer to search the logs. Investigating 100 reports takes 100 engineering hours in this example. AI could make each investigation quicker. What if support had a tool that let them diagnose routine cases without waiting for an engineer at all?</p>
+        <p>A customer places an order, but it never reaches the shop. Support asks an engineer to search the logs. Suppose investigating 100 such reports takes 100 engineering hours. AI could speed up each investigation. A diagnostic tool could remove the need to involve an engineer in routine cases at all.</p>
         <figure class="positive-path" id="positive-path">
           <h3>A possible path towards 10×</h3>
           <p class="scenario-caption">Illustrative engineering hours per 100 correctly diagnosed order reports</p>
@@ -80,7 +80,7 @@
           <div class="path-row"><div><span>AI-assisted diagnosis</span><strong>40 h</strong></div><div class="path-track" aria-hidden="true"><span style="width:40%"></span></div></div>
           <div class="path-row path-redesign"><div><span>Support diagnostic tool</span><strong>10 h</strong></div><div class="path-track" aria-hidden="true"><span style="width:10%"></span></div></div>
           <p>Suppose support can correctly diagnose 95 cases on its own. Engineering spends five hours on the remaining cases and five on upkeep. That's <strong>10× as many correctly diagnosed reports per recurring engineering hour.</strong></p>
-          <figcaption>These are made-up numbers, not measured results. Support still has work to do, and building the tool costs time. We would also need to consider privacy, security and quality. This doesn't show a tenfold improvement for the whole organization.</figcaption>
+          <figcaption>These are hypothetical numbers for recurring engineering effort, not measured savings or organization-wide 10×. Include the cost of building the tool, support effort, privacy, security and quality before judging the change.</figcaption>
         </figure>
         <details><summary>Compare the approaches and check the economics</summary>
           <div class="response-choices">
@@ -88,10 +88,10 @@
           <article><h3>Automation</h3><p>A diagnostic workflow reconstructs an order's path and identifies known failure patterns.</p></article>
           <article><h3>Transformation</h3><p>Support can interpret routine cases and choose an approved next step without asking engineering. Uncertain cases are escalated.</p></article>
         </div>
-          <p>Start with one engineering hour per report, or 24 minutes with AI assistance. These are assumptions for this example, separate from the calculator above. Now suppose the diagnostic tool takes 60 engineering hours to build and verify. After six batches of 100 reports, the original process would take 600 hours, AI-assisted diagnosis 240, and the tool-based approach 120 (60 to build the tool and 60 for exceptions and upkeep). That would be a fivefold improvement over the original process and a twofold improvement over AI-assisted diagnosis, before accounting for support effort, tool costs and other consequences.</p>
-          <p>Perhaps the team has wanted to build this tool for months, but it never seemed worth the time. AI might help the team investigate unfamiliar failures, build a prototype and test it against known cases. If the effort to build and verify the tool falls enough, the investment might pay off where it wouldn't have before. That's something to test, rather than a saving to assume.</p>
+          <p>Assume an hour of engineering per report, or 24 minutes with AI assistance (separate from the coding calculator). Building and verifying the tool takes 60 engineering hours. After 600 reports, the old process costs 600 engineering hours; AI-assisted diagnosis, 240; the tool, 120 (60 to build and 60 for exceptions and upkeep). Including that initial investment, the tool uses one-fifth of the original engineering effort and half the AI-assisted effort. Support effort, tool costs and other consequences are still excluded.</p>
+          <p>Perhaps the team has wanted this tool for months, but couldn't justify building it. If AI helps the team investigate unfamiliar failures, prototype and verify it cheaply enough, the economics might change. That's what we'd need to test.</p>
           <h3>What would have to be true?</h3>
-          <p>Start with a few failures the team understands well. Give support a read-only, access-controlled view of the order's journey, with evidence of what went wrong and an approved next step. Send uncertain or high-risk cases to engineering; knowing what failed doesn't mean the problem is fixed. Compare the tool with simpler changes and AI-assisted diagnosis. Before expanding it, measure engineering and support time, waiting, accuracy, resolution outcomes and tool costs, and assess the privacy risks.</p>
+          <p>Start with a few familiar failure patterns. Give support a read-only, access-controlled view of the order's journey, with evidence of what failed and an approved next step. Escalate uncertain or high-risk cases. Diagnosis is not resolution. Compare the tool with simpler changes and AI-assisted diagnosis, measuring engineering and support effort, waiting, accuracy, resolution outcomes, tool costs and privacy risks before expanding.</p>
         </details>
       </section>
       <section id="compounding" class="learning-step">
@@ -103,16 +103,16 @@
             <div><p class="eyebrow">Recurring return</p><p><strong>The diagnostic tool</strong> helps support investigate another missing order.</p><p class="comparison-arrow" aria-hidden="true">↓</p><p class="capability-node">The same capability saves work again.</p></div>
             <div><p class="eyebrow">Possible compounding</p><p><strong>Recorded order histories and diagnostic checks</strong> help build tests that replay past failures against new software.</p><p class="comparison-arrow" aria-hidden="true">↓</p><p class="capability-node">A new capability: <strong>catch known failures before release.</strong></p></div>
           </div>
-          <figcaption>These examples are hypothetical. Compounding describes how one investment helps another, rather than another way to handle the original request.</figcaption>
+          <figcaption>Hypothetical examples. The second path uses earlier work to build a capability the team didn't have before.</figcaption>
         </figure>
-        <p>The diagnostic tool can be worth having simply because it saves investigation time. It compounds if the knowledge and checks it provides also make reliable regression tests easier to develop, even after accounting for the work of adapting and maintaining them.</p>
-        <details><summary>Why is replay a different capability?</summary><p>A diagnostic tool helps explain an order that has already gone missing. A replay test recreates that sequence of events in isolation and checks how a new version of the software behaves. The recorded histories and diagnostic checks give the team a head start, but the tests still need representative, privacy-safe inputs, simulated dependencies and independent assertions. They must never place real orders or charge customers. To see whether the earlier work helped, compare the cost and quality of building replay tests with and without it.</p></details>
+        <p>Saving investigation time over and over may justify the tool on its own. The compounding claim is different: did the work on diagnosis reduce the cost or improve the quality of building reliable replay tests, after adaptation and upkeep?</p>
+        <details><summary>Why is replay a different capability?</summary><p>Diagnosis explains an order that has already gone missing. A replay test recreates the sequence of events against a new version of the software in isolation, before customers are affected. The team can start with its recorded histories and diagnostic checks, but still needs representative, privacy-safe inputs, simulated dependencies and independently established expected results. Tests must never place real orders or charge customers. Compare the cost and quality of developing replay tests with and without the earlier work.</p></details>
       </section>
       <section id="introduction-complete" class="lesson-completion" aria-labelledby="completion-title">
         <p class="eyebrow">End of the five-minute introduction</p>
-        <h2 id="completion-title">That's the central idea.</h2>
-        <p>Faster coding can help. Removing unnecessary work can help even more. If what we learn and build along the way makes a different improvement easier, our efforts can compound.</p>
-        <p>You're welcome to stop here or choose a next step:</p>
+        <h2 id="completion-title">What could you stop doing?</h2>
+        <p>Look for work you could remove rather than accelerate. Then ask what the knowledge and tools from that change might help your team do next. That's where compounding becomes possible.</p>
+        <p>If you have a recurring problem in mind, try the exercise below. Or stop here:</p>
         <p class="completion-action"><a class="button" href="#try">Apply it to your team · 10 min</a></p>
         <nav class="completion-links" aria-label="Optional learning paths">
           <a href="#mechanisms">Explore the six mechanisms</a>
@@ -124,17 +124,17 @@
       </section>
     </article>
     <article class="adoption-body newcomer-lesson optional-learning" aria-label="Optional next steps">
-      <header class="optional-learning-header"><p class="eyebrow">Optional next steps</p><p>Pick what is useful to you. There is no required reading order.</p></header>
+      <header class="optional-learning-header"><p class="eyebrow">Optional next steps</p><p>Choose whichever is useful to you.</p></header>
       <section id="try" class="learning-step">
         <p class="eyebrow">Apply · 10-minute team exercise</p>
         <h2>Find one opportunity in your own work</h2>
-        <p>Think back over the last week. What did your team have to do yet again? Choose a real example of work that keeps coming back and gets in the way of something you want to accomplish. Jot down answers to these three questions.</p>
+        <p>Think back over the last week. What did your team have to do yet again? Pick a real example of recurring work that gets in the way of a useful outcome. Jot down three answers.</p>
         <ol>
           <li><strong>What work keeps coming back?</strong> Who does it, why is it needed, and where does it wait? For example: every migration waits for a specialist to check for database locks.</li>
-          <li><strong>What would change the work?</strong> Could you remove the need, make ordinary cases independently verifiable, or simplify a dependency? For example: a reproducible migration check that the receiving team can run and interpret.</li>
+          <li><strong>What would change the work?</strong> Could you remove the task, let people check routine cases themselves or remove a dependency? For example: a migration check the team can run and interpret without the specialist.</li>
           <li><strong>What could we build on top of this?</strong> Name one different capability the investment might help you develop. For example: comparing two migration strategies under realistic workloads.</li>
         </ol>
-        <p>Before committing to the change, plan a small experiment. Record how much effort and waiting the work involves today, what goes wrong, and the quality you need. Agree on what would make you continue, change course or stop. The first improvement may be worth doing even if the second never happens.</p>
+        <p>Plan a small experiment. Record today's effort, waiting, errors and required quality. Decide what would make you continue, change course or stop. A useful first improvement needn't lead to another one to be worthwhile.</p>
         <details class="worked-proposal"><summary>See a completed example experiment proposal</summary>
           <p class="scenario-caption">Hypothetical plan, not a completed experiment</p>
           <dl>
@@ -151,18 +151,18 @@
         <p>For more examples and measurement ideas, see <a href="../adoption/experiments.html">experiments to adapt</a>. For organizational decisions about ownership, funding and learning, read the <a href="../adoption/">team guide</a>.</p>
       </section>
       <section id="mechanisms" class="learning-step">
-        <p class="eyebrow">A toolkit for your next engineering conversation</p>
+        <p class="eyebrow">Six mechanisms</p>
         <h2>Six ways to change the work</h2>
-        <p>The mechanisms can reinforce one another. Here is how they might interact in the missing-order example.</p>
+        <p>In the missing-order example, several changes can help one another.</p>
         <dl class="mechanism-toolkit">
           <div><dt>Elimination</dt><dd><strong>Remove the engineering request.</strong> Let support diagnose routine cases independently.</dd></div>
           <div><dt>Autonomy</dt><dd><strong>Reduce supervision.</strong> Run routine diagnostic checks automatically; escalate uncertainty.</dd></div>
-          <div><dt>Parallelism</dt><dd><strong>Remove the wait.</strong> Support can investigate several independent orders without queuing behind one engineer.</dd></div>
+          <div><dt>Parallelism</dt><dd><strong>Work independently.</strong> Support can investigate several independent orders without queuing behind one engineer.</dd></div>
           <div><dt>Simplification</dt><dd><strong>Reduce complexity.</strong> Make order states and failure reasons consistent across systems.</dd></div>
-          <div><dt>Learning</dt><dd><strong>Improve judgment.</strong> Investigate recurring exceptions to discover which failure causes are worth removing.</dd></div>
+          <div><dt>Learning</dt><dd><strong>Understand the failures.</strong> Study recurring exceptions to find which causes are worth removing.</dd></div>
           <div><dt>Compounding</dt><dd><strong>Make the next investment easier.</strong> Use retained histories and diagnostic checks to develop regression replay tests.</dd></div>
         </dl>
-        <p>Look for these mechanisms in your own work. Their effects depend on the situation; you can't simply multiply them together. <a href="overview.html#ambition">Explore the mechanisms in more depth.</a></p>
+        <p>These mechanisms can overlap. Don't multiply their effects into a productivity estimate. <a href="overview.html#ambition">Explore the mechanisms in more depth.</a></p>
       </section>
       <section id="how" class="learning-step">
         <h2>What could engineering feel like?</h2>
@@ -170,10 +170,10 @@
           <div><h3>Today</h3><ul><li>Work through recurring requests.</li><li>Wait for specialists and approvals.</li><li>Investigate problems when they become urgent.</li></ul></div>
           <div><h3>A possible future</h3><ul><li>Remove categories of recurring work.</li><li>Let suitable changes proceed independently.</li><li>Investigate needs and compare designs before committing.</li></ul></div>
         </div>
-        <p>People could spend more time answering important questions, improving things for customers and developing the next capability. They would still be responsible for decisions that require judgment, authority or an understanding of risk. That's a possible future, not a prediction.</p>
+        <p>Fewer recurring handoffs could leave people more time to understand customers, investigate failures and compare possible designs. They would still own decisions that require judgment, authority or an understanding of risk.</p>
         <details>
           <summary>Go deeper: farms, factories and engineering capital</summary>
-          <p>We call continuing investigation a <strong>software farm</strong> and delivery of sufficiently understood work a <strong>software factory</strong>. These are roles, not necessarily separate departments. What the team learns or builds—understanding, tests, tools, methods and architecture—is <strong>engineering capital</strong>. Retaining it is useful only when it helps people act in later work.</p>
+          <p>A <strong>software farm</strong> investigates questions worth answering. A <strong>software factory</strong> delivers changes whose purpose and acceptance criteria are sufficiently understood. One team can do both. The understanding, tests, tools, methods and architecture it can draw on form its <strong>engineering capital</strong>.</p>
           <p>Read more about <a href="overview.html#operating-models">farms and factories</a> and <a href="../foundations.html">the foundations</a>.</p>
         </details>
         <p><a class="text-link" href="#try">Find an opportunity in your own work</a></p>
@@ -198,7 +198,7 @@
         <h2>Find your path</h2>
         <p>Choose the situation that sounds most like yours. Read the linked piece, then try the suggested question on a recent example. You do not need to read the collections in order.</p>
         <dl>
-          <dt>AI makes us code faster, but delivery is still slow.</dt><dd>Read <a href="../paths/#ambition">Paths towards 10×: let the ambition expose a ceiling</a>. Ask which work or wait would remain if implementation were free.</dd>
+          <dt>AI makes us code faster, but delivery is still slow.</dt><dd>Read <a href="../paths/#ambition">Paths towards 10×: check what still limits you</a>. Ask which work or wait would remain if implementation were free.</dd>
           <dt>Customers keep requesting similar custom changes.</dt><dd>Follow <a href="../paths/customer-integrations.html">the worked integration case</a>. Compare two contrasting requests and identify which differences actually matter.</dd>
           <dt>We spend too much time waiting for another team.</dt><dd>Try the <a href="../examples/coordination-avoidance.html">coordination comparison</a>. Identify what shared resource or decision prevents independent work, and what would make delegation safe.</dd>
           <dt>We fix the same kinds of failures over and over.</dt><dd>Try <a href="../examples/two-deliveries-one-payment.html">Two deliveries. One payment.</a> Identify an incident case you could preserve and use to investigate a later change.</dd>

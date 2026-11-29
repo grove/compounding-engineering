@@ -21,29 +21,29 @@
     </div>
   </header>
   <main id="main" class="adoption-page" tabindex="-1">
-    <header><p class="eyebrow">The foundations</p><h1>How organizations<br>become more capable</h1><p class="intro">A tool that saves you time every week is worth having if those savings justify its cost. What if it also made a different tool easier to build?</p></header>
+    <header><p class="eyebrow">The foundations</p><h1>How organizations<br>become more capable</h1><p class="intro">A tool can save time every week. Could the work of building it also make something else possible?</p></header>
     <nav class="adoption-nav" aria-label="On this page"><a href="#transformation">Transformation</a><a href="#operating-models">Farms and factories</a><a href="#capability">Capability</a><a href="#compounding">Compounding</a><a href="#learning">Learning</a><a href="#adaptation">Adaptation</a><a href="#evidence">Evidence</a></nav>
     <article class="adoption-body">
       <section>
         <h2>Engineer the engineering system</h2>
         <p>Suppose you want to compare two versions of a service. The code is ready, but you have to wait for a colleague to set up the shared test environment and clean up after the previous experiment. Someone has to explain the setup to the next engineer. Faster coding doesn't remove that work.</p>
         <p>The team could build a service that provisions isolated environments from a declared configuration and tears them down afterward. Engineers and agents could then start experiments without asking a colleague to set things up. The team gains a capability, and the setup queue can disappear for eligible work.</p>
-        <p>This redesign is hypothetical. It would succeed if the team could complete useful investigations faster or at lower total cost without sacrificing quality, including the work of running the service. What the team learns along the way might also help with its next investment.</p>
-        <p>To get closer to tenfold effectiveness, could we make each redesign help with the next? The environment service might save setup time. It might teach the team which dependencies matter. It might also make an entirely different investigation affordable. We'd need evidence for each of those benefits.</p>
+        <p>This hypothetical redesign would be worthwhile if investigations finished sooner or at lower total cost, including operation, while meeting the required quality.</p>
+        <p>The service might also teach the team which dependencies matter and make a different kind of investigation affordable. Those are three separate benefits: less setup work, better understanding and a new capability. Each needs evidence.</p>
         <p>The <a href="paths/">paths guide</a> explores possible sequences. This page sets out the distinctions needed to judge them.</p>
       </section>
       <section id="transformation">
         <h2>Treat the workflow as a design choice</h2>
-        <p>Look at the work as if you were designing it today. Which steps serve a necessary purpose? Which exist because someone has to remember to start a job, carry information from one tool to another or wait for a specialist? The answers might lead you to change the architecture, who gets to make a decision or even where the work begins.</p>
+        <p>If you were designing this workflow today, would you still ask someone to start a job, carry information between tools or wait for a specialist? Look at the purpose of each step. You may need to rethink the architecture, who can make a decision or where the work begins.</p>
         <dl>
           <dt>Acceleration</dt><dd>An agent helps an engineer configure the environment faster. The existing workflow takes less effort.</dd>
           <dt>Automation</dt><dd>A service provisions the environment when eligible work arrives. The repeated procedure no longer needs someone to perform it.</dd>
           <dt>Transformation</dt><dd>Independent investigations provision their own environments, compare alternatives and preserve their results. The organization can investigate differently because a coordination dependency has gone.</dd>
         </dl>
-        <p>These changes often overlap. Automation can transform a workflow, and so can a simpler architecture without any agents. When a task repeatedly demands someone's attention, ask whether you could remove it, redesign it or automate it without losing the benefit it provides.</p>
+        <p>These changes can overlap. Automation might transform a workflow, as might a simpler architecture without any agents. Ask whether recurring work could disappear without sacrificing the outcome.</p>
         <p>Follow the whole route from need to outcome. Discovery may require better access to customer evidence. A shared business rule may need a clear owner. An interface change may let teams release independently. A diagnostic procedure may become part of responding to an incident. Testing is one enabling capability within this larger design space.</p>
         <p>The <a href="https://grove.github.io/engineering-that-compounds/essays/what-would-ten-times-look-like.html">Theory of Constraints discussion</a> gives investment a direction: identify what limits a chosen outcome, use existing capacity better, align surrounding work with it, change the constraint where necessary, and then look again. You might make one step much faster and find that the result takes just as long to reach.</p>
-        <p>The 10× ambition gives us a reason to look beyond small optimizations. Try a change to a real workflow, see what happens and use the findings to decide what is worth learning or building next.</p>
+        <p>This is why the 10× ambition matters: it helps us look for a different way to work, not just faster individual steps.</p>
       </section>
       <section id="operating-models">
         <h2>Software farms and software factories</h2>
@@ -55,21 +55,21 @@
       </section>
       <section id="capability">
         <h2>Owning a tool is not enough</h2>
-        <p>Suppose the provisioning command is in the repository, but every time you use it, you have to ask its author which configuration to use. <a href="https://grove.github.io/engineering-that-compounds/essays/engineering-capital.html">Engineering capital</a> is what an organization can draw on: people's understanding, executable tools, recorded knowledge, useful boundaries and ways of working together. A capability is something the organization can reliably accomplish through its people and systems under stated conditions.</p>
-        <p>The provisioning command is one piece of capital. The capability is being able to run an isolated investigation reliably without asking its author for help. That requires access, knowing which inputs to use, cleaning up, controlling costs and recognizing when the environment isn't suitable.</p>
-        <p>Name a capability as work the system can do: “an engineer or agent can start a representative performance experiment, obtain interpretable results and retire its environment within the agreed budget.” State the limits. The environment might support performance comparisons while leaving production failover outside its scope.</p>
-        <p>Describing the capability this way keeps the focus on what the team can actually do. The provisioning service is useful because it lets people investigate things they couldn't before, or do so with less intervention and cost.</p>
+        <p>Suppose the provisioning command is in the repository, but every time you use it, you have to ask its author which configuration to use. <a href="https://grove.github.io/engineering-that-compounds/essays/engineering-capital.html">Engineering capital</a> is what a team has built up and can draw on: knowledge, tools, software boundaries and ways of working together. A capability is something it can reliably do with those resources, within known limits.</p>
+        <p>The provisioning command is capital. Running an isolated investigation without asking its author for help is a capability. That requires access, knowing which inputs to use, cleanup, cost control and recognizing when an environment isn't suitable.</p>
+        <p>Describe the work the team can now do: “an engineer or agent can run a representative performance experiment, interpret the results and tear down the environment within the agreed budget.” Say where it stops: the environment may be unsuitable for testing production failover.</p>
+        <p>The measure of a capability is what someone can accomplish with it, at what quality and cost.</p>
       </section>
       <section id="independent-action">
         <h2>Develop the ability to act independently</h2>
-        <p>Imagine asking another team to confirm the same business rule before each release. An agreed business contract, credible assurance and clear decision rights may let teams carry out a class of changes without asking again. These, too, are engineering capital. The capability is demonstrated when independent actions produce acceptable collective outcomes.</p>
+        <p>Imagine asking another team to confirm the same business rule before each release. An agreed business contract, credible assurance and clear decision rights may let teams carry out a class of changes without asking again. These, too, are engineering capital. The test is whether the teams can act independently and still meet their obligations together.</p>
         <p>Two changes can each be safe on their own and still cause trouble together: both teams might rely on the same recovery capacity or make conflicting promises. A cheap shared check may be the simplest answer. If a resource can be measured and allocated exclusively, standing rights can sometimes remove the need to coordinate each change. Setting, monitoring and reallocating those rights costs effort; overlooked dependencies and changes in capacity can invalidate them.</p>
-        <p>Investigate whether learning reveals the recurring dependency, whether simplification removes it, and whether the resulting boundary makes autonomy and parallel work economical. Recurring savings establish a return. Compounding requires evidence that the capability helps develop a distinct later capability, perhaps migration or withdrawal of a service, after adaptation and upkeep.</p>
+        <p>Find out why the dependency exists, then ask whether a simpler boundary could remove it. If it works, look for a further benefit: does that boundary make it easier to develop a safe migration or service withdrawal capability? Count adaptation and upkeep.</p>
         <p>The <a href="paths/customer-integrations.html#shared-capacity">integration case</a> follows this difficulty into operation; the <a href="examples/coordination-avoidance.html">synthetic model</a> illustrates both the opportunity and its limits.</p>
       </section>
       <section id="compounding">
         <h2>What, exactly, is compounding?</h2>
-        <p>Several useful things can happen to the same retained work. They deserve different names because they require different evidence.</p>
+        <p>The same environment service may help in five ways. They are worth distinguishing because each calls for different evidence.</p>
         <dl>
           <dt>Accumulation</dt><dd>The environment configuration and provisioning command survive in the repository. We have kept something.</dd>
           <dt>A recurring return</dt><dd>The service removes setup effort from the next eligible investigation. It has helped again.</dd>
@@ -77,19 +77,19 @@
           <dt>Composition</dt><dd>The team combines provisioning, workloads and comparison tools into a repeatable performance investigation.</dd>
           <dt>Compounding</dt><dd>The earlier investments reduce the cost or improve the quality of developing that new investigation capability, after adaptation and upkeep are counted.</dd>
         </dl>
-        <p>Complementarity and composition can enable compounding. Neither establishes it on its own. Repeated use can justify a tool even when no further capability follows.</p>
-        <p>Learning connects these investments. In the hypothetical environment example, an engineer's understanding becomes a declared configuration. Experiments clarify which dependencies matter. That evidence supports a simpler boundary, which makes independent delivery possible. Other engineers can learn from those cases and design the next investigation with less help. Knowledge moves between judgment, executable tools, recorded reasoning and architecture.</p>
-        <p>Each connection needs examination. A copied configuration may carry the wrong assumption; a retained explanation may no longer fit. The next person or agent should be able to apply the understanding and recognize its limits. Revise or retire what misleads. <a href="https://grove.github.io/engineering-that-compounds/essays/compounding-learning.html">Compounding learning</a> follows this work from an explanation to later use.</p>
-        <p>Decide where recovered capacity will go. Some can deliver customer value; some can fund investigation of the next constraint. Reinvestment gives the transformation a way to continue. Record separately whether the earlier capabilities actually made that next investment easier. Savings and a growing collection of tools do not establish this on their own.</p>
+        <p>Capabilities that work well together may make a new one easier to build. But combining them is not evidence that it took less effort or produced a better result. A tool that saves work repeatedly may already justify its cost.</p>
+        <p>Learning can connect these investments. An engineer turns knowledge of the test setup into a configuration. Experiments then reveal which dependencies matter, perhaps supporting a simpler boundary that permits independent delivery. Colleagues who understand those findings may design their next investigation without the same help.</p>
+        <p>Check each connection. A copied configuration might contain a wrong assumption, or an explanation might be out of date. Can the next engineer apply the lesson and recognize its limits? Revise or retire guidance that misleads. <a href="https://grove.github.io/engineering-that-compounds/essays/compounding-learning.html">Compounding learning</a> follows this work from an explanation to later use.</p>
+        <p>Decide where to spend the time actually freed up, including whether to fund another improvement. Funding that work is different from making it easier through earlier capabilities. Record those effects separately.</p>
         <p>When Google's Ads team tried moving its MySQL databases to Borg, database tasks could move much more frequently. Manual failover took 30–90 minutes per instance; to meet availability goals, the team needed downtime to stay below 30 seconds per failover. They automated failover, but also had to change applications to cope with failures. In their <a href="https://sre.google/sre-book/automation-at-google/">published account</a>, the team reports that less routine maintenance freed time to automate other work, including schema changes. This is a documented example of reinvestment; it does not isolate the effect of the earlier capability on the cost or quality of developing the later one.</p>
         <p>Bruce Kogut and Udo Zander's <a href="https://doi.org/10.1287/orsc.3.3.383">work on combinative capabilities</a> describes how firms develop skills by recombining existing capabilities, including the ways people cooperate. Martin Weitzman's <a href="https://doi.org/10.1162/003355398555595">recombinant growth model</a> examines combinations of ideas; Milgrom and Roberts' <a href="https://doi.org/10.1016/0165-4101(94)00382-F">work on complementarities</a> explains why investments can be more valuable together. These are foundations for the argument, not validation of this particular engineering practice.</p>
         <p>Try a small composition before drawing an organization-wide capability map. Choose a worthwhile task that is currently difficult, identify two or three things you already know how to do, and test whether connecting them helps. The <a href="https://grove.github.io/patterns-of-compounding-engineering/patterns/capability-composition.html">Capability composition pattern</a> walks through that decision.</p>
       </section>
       <section>
         <h2>Improve the way you improve</h2>
-        <p>Shipping a useful change is engineering work. Building a factory that can deliver similar changes improves how you do that work. Finding a reliable way to discover and remove bottlenecks in the factory improves how you make improvements.</p>
+        <p>Shipping a useful change is engineering work. A factory that delivers similar changes improves how the team works. A reliable method for diagnosing bottlenecks in that factory improves the team's ability to change the way it works.</p>
         <p>Douglas Engelbart distinguished these three levels in <a href="https://dougengelbart.org/content/view/116/">Toward High-Performance Organizations</a>. The third level matters here because a better experimental method may help a team build several different capabilities. It also costs time. An elaborate improvement system with no worthwhile problem to work on has little to offer.</p>
-        <p>The work includes several purposes that are easy to lose sight of when delivery is urgent.</p>
+        <p>Delivery pressure can make us forget some of these jobs:</p>
         <dl>
           <dt>Discover</dt><dd>Find out what customers or colleagues need, and which problem is worth solving.</dd>
           <dt>Deliver</dt><dd>Make a change that addresses that need.</dd>
@@ -101,7 +101,7 @@
       </section>
       <section id="learning">
         <h2>Let the evidence change the question</h2>
-        <p>Learning should change how we understand the software, its users or our own work. We might pursue a different outcome, discover a different bottleneck or choose a better design. With practice, engineers also develop judgment they can apply to unfamiliar situations. Generating a summary doesn't show that any of this has happened.</p>
+        <p>Learning matters when it changes our understanding or judgment. We might discover a different bottleneck, choose a better design or recognize a problem in an unfamiliar situation. A generated summary tells us little about whether anyone has learned.</p>
         <p>Suppose every release waits for a senior engineer's approval. Preparing the approval material faster is one possible improvement. Finding that the rule was introduced for a release mechanism retired two years ago could suggest another. Before changing it, establish what the approval still protects and who has authority to revise it.</p>
         <p>Argyris's <a href="https://hbr.org/1977/09/double-loop-learning-in-organizations">double-loop learning</a> questions the governing assumptions as well as the actions taken within them. That is how an improvement effort can discover it is solving the wrong problem.</p>
         <p>Decide in advance what would make you change your mind. If slow test setup is the suspected cause, predict what will happen when a prepared case is available. Then watch the next eligible change. If it still waits for a product decision, the better fixture has not resolved the delay. This use of a prediction, observation and revised explanation follows the <a href="https://deming.org/explore/pdsa/">Plan-Do-Study-Act cycle</a>.</p>
@@ -126,7 +126,7 @@
         <h2>What AI changes</h2>
         <p>Think of the questions you keep putting off: an unexplained rise in memory use, a dependency you might not need, a business rule that could be simpler. AI can help investigate these questions, compare designs and build tools for recurring work. More importantly, AI may make it worthwhile to automate workflows or investigate questions that used to be too expensive.</p>
         <p>Use ordinary programs for predictable scheduling, provisioning, permission enforcement and cleanup. Use agents where interpretation or adaptation is useful. Then reconsider the surrounding work: who must start it, what it needs to know, how it finishes and which exceptions come back to a person. Even a much better model won't settle those decisions for you.</p>
-        <p>The cheaper it gets to generate alternatives, the more attention we need to give to choosing among them. Ten plausible explanations still need an observation that distinguishes them. A hundred generated customer scenarios still need contact with real customers. A fast agent still needs a trustworthy way to discover that its change is wrong.</p>
+        <p>As alternatives get cheaper to generate, choosing among them becomes more important. Ten plausible explanations still need an observation that distinguishes them. A hundred generated customer scenarios still need contact with real customers. A fast agent still needs a trustworthy way to discover that its change is wrong.</p>
         <p>Invest in the evidence and understanding that let people make those decisions: reviewed domain cases, independent checks, accessible source material and clear authority to act. Watch the cost of interpreting results as well as producing them. An agent that starts changes faster than the team can verify them may simply create a larger queue. <a href="https://grove.github.io/engineering-that-compounds/essays/the-economics-of-feedback.html">The economics of feedback</a> examines where a shorter, more informative loop can help.</p>
       </section>
       <section id="evidence">
