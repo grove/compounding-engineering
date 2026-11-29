@@ -1,22 +1,22 @@
 # Compounding Engineering
 
-Our ambition is to become ten times more effective at delivering valuable software outcomes with AI. These publications explore what engineering would have to become for that to be plausible: which work could disappear, which decisions and procedures could be delegated, and what one improvement could make possible next.
+Could AI help us become ten times more effective at delivering valuable software, once quality and total cost are taken into account? That's the ambition behind Compounding Engineering. Writing code faster is only a start. These publications ask which work we could stop doing, which decisions we could delegate safely, and how today's improvements could make tomorrow's work easier.
 
-The site is at [grove.github.io/compounding-engineering](https://grove.github.io/compounding-engineering/). It is a publication, developed through essays, practical guidance and clearly identified examples.
+Read the [publication online](https://grove.github.io/compounding-engineering/). It brings together essays, practical guides and illustrative examples.
 
 ## Where to start
 
-- [Compounding Engineering in five minutes](https://grove.github.io/compounding-engineering/start/) introduces three central ideas through an interactive effort model, a hypothetical missing-order investigation that changes how support and engineering work, and the distinction between repeated savings and developing a new capability. The short team exercise, six mechanisms, problem-based reading paths and common questions are optional next steps. [The full overview](https://grove.github.io/compounding-engineering/start/overview.html) connects the ideas and companion collections.
+- [Compounding Engineering in five minutes](https://grove.github.io/compounding-engineering/start/) starts with the limits of faster coding, follows an order that goes missing, and shows how one improvement might make another possible. Try the calculator as you read. Afterwards, there is a short team exercise and further reading if you want to explore the ideas. [The full overview](https://grove.github.io/compounding-engineering/start/overview.html) shows how the ideas and companion collections fit together.
 - [Where could 10× come from?](https://grove.github.io/engineering-that-compounds/essays/where-could-10x-come-from.html) develops the six mechanisms of transformation and their interactions.
-- [Paths towards 10×](https://grove.github.io/compounding-engineering/paths/) compares possible routes from recurring work to different ways of organizing engineering.
-- [When every customer needs an integration](https://grove.github.io/compounding-engineering/paths/customer-integrations.html) follows a hypothetical team through rejected designs, product decisions, independent delivery and a later capability.
-- [How organizations become more capable](https://grove.github.io/compounding-engineering/foundations.html) explains engineering capital, learning, constraints and what distinguishes compounding from repeatedly using a tool.
-- [The team guide](https://grove.github.io/compounding-engineering/adoption/) covers investment, ownership and learning. Its [worksheet](https://grove.github.io/compounding-engineering/adoption/investment-canvas.html) helps frame one attempt.
+- [Paths towards 10×](https://grove.github.io/compounding-engineering/paths/) explores how teams could redesign the work they keep having to do.
+- [When every customer needs an integration](https://grove.github.io/compounding-engineering/paths/customer-integrations.html) follows a hypothetical team as it works out which customer differences matter, rejects a tempting design and finds a way to deliver integrations more independently.
+- [How organizations become more capable](https://grove.github.io/compounding-engineering/foundations.html) looks at what teams learn and build over time, why bottlenecks matter, and when an investment does more than save the same work again.
+- [The team guide](https://grove.github.io/compounding-engineering/adoption/) helps teams decide what to invest in, who owns it and how to learn from the results. Its [worksheet](https://grove.github.io/compounding-engineering/adoption/investment-canvas.html) helps frame one attempt.
 - [What the evidence supports](https://grove.github.io/compounding-engineering/evidence.html) explains the sources and their limits. The companion [open questions](https://grove.github.io/engineering-that-compounds/research/open-questions.html) describe investigations that could change the argument.
 
-The [billing demonstration](https://grove.github.io/compounding-engineering/examples/two-deliveries-one-payment.html) has its own page. It illustrates how a retained case can help with later changes; it does not measure a team's effectiveness.
+In the [billing demonstration](https://grove.github.io/compounding-engineering/examples/two-deliveries-one-payment.html), you can follow a duplicate-payment case through several changes. It shows how an example can be useful again, not how much more effective a real team would become.
 
-The [coordination comparison](https://grove.github.io/compounding-engineering/examples/coordination-avoidance.html) explores pooled and delegated capacity under changing demand. It is a synthetic model, not evidence of organizational effectiveness. The [coordination experiment](https://grove.github.io/compounding-engineering/adoption/experiments.html#coordination-experiment) proposes a real-world comparison; the [publication experiment](https://grove.github.io/compounding-engineering/adoption/experiments.html#publication-experiment) proposes applying the same ideas to the collections themselves.
+The [coordination comparison](https://grove.github.io/compounding-engineering/examples/coordination-avoidance.html) lets you compare shared and delegated capacity as demand changes. The model is synthetic; it does not measure how a real organization would perform. The [coordination experiment](https://grove.github.io/compounding-engineering/adoption/experiments.html#coordination-experiment) proposes a real-world comparison; the [publication experiment](https://grove.github.io/compounding-engineering/adoption/experiments.html#publication-experiment) proposes applying the same ideas to the collections themselves.
 
 ## Beyond the software factory
 
@@ -38,7 +38,7 @@ Essays and patterns remain in their own repositories. Link to them rather than k
 
 ## Test the newcomer experience
 
-Use the [newcomer usability test protocol](NEWCOMER-TESTING.md) to observe real readers, check comprehension and identify the next improvements. No sessions are reported yet.
+The [newcomer usability test protocol](NEWCOMER-TESTING.md) is a plan for watching people use the site for the first time. It helps us find out what readers understand and where they get stuck. We have not run any sessions yet.
 
 ## Work on the site
 
@@ -59,7 +59,7 @@ Start with a problem an engineer might recognize. Follow an example far enough t
 
 Keep research findings, published accounts, illustrative examples and hypotheses distinguishable. Link factual claims to the sources that support them. Do not invent the author's experiences, customer results or measurements. The billing demonstration is a sequential, in-memory model, not a production payment processor.
 
-An article should add something the neighboring pieces need. Before adding another explanation of a familiar idea, improve the route to the existing one. When proposing a capability that compounds, identify the later investment it could help and what would count as evidence. A useful tool can justify its upkeep without supporting that stronger claim.
+Give each article a reason to exist. If another piece already explains an idea well, help readers find it instead of repeating it. When you suggest that an investment could compound, say what it might help the team build next and how you would know it helped. A useful tool does not have to compound to earn its keep.
 
 ## Publish
 

@@ -31,8 +31,8 @@
         <p class="eyebrow">The full overview</p>
         <h1 id="hero-title">How the ideas<br><em>fit together</em></h1>
         <p class="hero-lede">Our ambition is to become 10× more effective at delivering valuable software outcomes with AI.</p>
-        <p class="hero-intro">A team can prepare a patch in minutes and still wait days to put it into use. Faster coding helps, but leaves us with a larger question: how much of the surrounding work could we remove, reorganize or let run without us?</p>
-        <p class="hero-intro">Compounding Engineering means changing how engineering work happens, learning from the results, and using what we build or learn to make the next improvement easier.</p>
+        <p class="hero-intro">A patch may take minutes to prepare and days to put into use. Faster coding helps, but what about the time spent waiting, investigating and coordinating? How much of that work could we remove or do differently?</p>
+        <p class="hero-intro">Compounding Engineering is about changing how we work, finding out what actually helps, and using what we learn and build to make future improvements easier.</p>
         <div class="hero-actions newcomer-actions">
           <a class="button" href="./">Read the five-minute introduction</a>
           <a class="text-link" href="./#try">Try it with your team</a>
@@ -43,7 +43,7 @@
       <figure class="growth-figure">
         <svg class="growth-rings" viewBox="0 0 540 560" role="img" aria-labelledby="growth-title growth-description">
           <title id="growth-title">One investment can enable the next</title>
-          <desc id="growth-description">On-demand environments can remove a shared setup queue and make repeatable comparisons of possible designs affordable. Learning from the work can help develop another capability. The rings illustrate a possible sequence, not measured growth.</desc>
+          <desc id="growth-description">Imagine replacing a shared test environment with one that teams can create whenever they need it. That removes a queue and may make it affordable to run repeatable experiments comparing different designs. Each capability can help the team build the next. The rings show a possible sequence, not measured growth.</desc>
           <defs>
             <pattern id="dot-grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#315340" opacity=".16"/></pattern>
           </defs>
@@ -98,8 +98,8 @@
       <div class="idea-intro">
         <p>A customer places an order, but the shop never receives it. Support asks an engineer to trace the order through several systems and explain what happened.</p>
         <div>
-          <p>AI could help the engineer investigate faster. A workflow could reconstruct the order's path. Or a read-only diagnostic tool could give support enough evidence and an approved next step for routine cases.</p>
-          <p>The last approach removes engineering's involvement in eligible investigations, but the tool has to be maintained and support still does work. If the recorded histories and checks also help develop regression tests that replay past failures, a different capability becomes easier to build. <a href="index.html#compounding">Follow that connection in the introduction.</a></p>
+          <p>AI could help the engineer search the logs faster. A workflow could reconstruct the order's journey automatically. A read-only diagnostic tool could go a step further, showing support what went wrong and what to do next in routine cases.</p>
+          <p>Support would no longer have to ask an engineer about routine cases, although someone would still need to maintain the tool. Later, the team might use the recorded histories and checks to build regression tests that replay past failures. The earlier investment would then help the team build something new. <a href="index.html#compounding">Follow that connection in the introduction.</a></p>
         </div>
       </div>
       <div class="returns-grid">
@@ -112,7 +112,7 @@
     <section class="section shell" id="ambition" aria-labelledby="ambition-title">
       <div class="section-heading reading-heading">
         <div><p class="eyebrow">Six mechanisms to investigate</p><h2 id="ambition-title">Where could<br><em>10× come from?</em></h2></div>
-        <p>No single tool gives us the answer. These are six ways the work could change, and questions worth asking about each.</p>
+        <p>Getting to 10× would probably require several changes that help one another. Here are six possibilities to consider when looking at your own team's work.</p>
       </div>
       <div class="mechanism-grid">
         <article><h3>Elimination</h3><p>Which requests, handoffs or procedures could stop being necessary?</p></article>
@@ -122,30 +122,30 @@
         <article><h3>Learning</h3><p>How could cheaper investigation help people understand more and make better decisions?</p></article>
         <article><h3>Compounding</h3><p>What could this investment leave behind that makes a different capability easier to develop?</p></article>
       </div>
-      <p class="section-followup">The interactions matter. Understanding a recurring customer need might let us simplify a product boundary; that boundary might make independent verification and autonomous delivery practical. <a href="https://grove.github.io/engineering-that-compounds/essays/where-could-10x-come-from.html">The essay follows these connections through a scheduling product.</a></p>
+      <p class="section-followup">The mechanisms can build on each other. Better understanding of a recurring customer need may suggest a simpler product boundary. That, in turn, might let a team verify and deliver changes independently. <a href="https://grove.github.io/engineering-that-compounds/essays/where-could-10x-come-from.html">The essay follows these connections through a scheduling product.</a></p>
     </section>
 
     <section class="section shell" id="coordination" aria-labelledby="coordination-title">
       <div class="idea-intro">
         <div><p class="eyebrow">A path to investigate</p><h2 id="coordination-title">What if the handoff<br><em>were unnecessary?</em></h2></div>
-        <div><p>Two teams can each prepare a correct change and still depend on the same person or recovery capacity. Making both faster does not resolve that conflict.</p><p>Could we establish boundaries and authority that let suitable work proceed independently, while keeping the combined consequences supportable? The <a href="../paths/customer-integrations.html#shared-capacity">integration case</a> explores this possibility. <a href="../examples/coordination-avoidance.html">Try a small synthetic comparison</a> to see why delegating more is not always better.</p><p class="example-caption">A proposed connection between the six mechanisms, not a measured route to 10×.</p></div>
+        <div><p>Two teams might both have changes ready to ship, yet need the same specialist or recovery capacity. Writing those changes faster won't remove the queue.</p><p>Could teams have the authority and resources to make suitable changes independently without exceeding what the organization can safely support? The <a href="../paths/customer-integrations.html#shared-capacity">integration case</a> explores this possibility. <a href="../examples/coordination-avoidance.html">Try a small synthetic comparison</a> to see why delegating more is not always better.</p><p class="example-caption">A proposed connection between the six mechanisms, not a measured route to 10×.</p></div>
       </div>
     </section>
 
     <section class="section shell" id="operating-models" aria-labelledby="operating-models-title">
       <div class="section-heading"><p class="eyebrow">Two jobs for an engineering organization</p><h2 id="operating-models-title">Software farms<br><em>and software factories</em></h2></div>
       <div class="operating-models-grid">
-        <article><h3>A farm starts with a question.</h3><p>Why does every release need the same intervention? Do customers still use this feature? Could we remove a service? A software farm organizes continuing investigation into questions like these.</p><p>A finding might justify a change, expose a mistaken assumption or give us a reason to leave things alone.</p><a class="text-link" href="https://grove.github.io/software-that-improves-with-age/essays/continuous-cultivation-of-software.html">Read about software farms</a></article>
-        <article><h3>A factory starts with work to do.</h3><p>A software factory takes a sufficiently understood need through implementation, verification, release and follow-up. Suitable work proceeds within agreed authority, with people handling decisions the system cannot make.</p><p>Recurring interruptions tell us where the arrangement still depends on somebody filling a gap.</p><a class="text-link" href="https://grove.github.io/engineering-that-compounds/essays/engineering-by-exception.html">Read Engineering by exception</a></article>
+        <article><h3>A farm starts with a question.</h3><p>Why does every release need the same intervention? Do customers still use this feature? Could we remove a service? A software farm organizes continuing investigation into questions like these.</p><p>The answer might suggest a change, overturn an assumption or show that we're better off leaving things alone.</p><a class="text-link" href="https://grove.github.io/software-that-improves-with-age/essays/continuous-cultivation-of-software.html">Read about software farms</a></article>
+        <article><h3>A factory starts with work to do.</h3><p>A software factory takes a sufficiently understood need through implementation, verification, release and follow-up. Suitable work proceeds within agreed authority, with people handling decisions the system cannot make.</p><p>When the same interruptions happen again and again, they tell us where someone still has to fill a gap in the process.</p><a class="text-link" href="https://grove.github.io/engineering-that-compounds/essays/engineering-by-exception.html">Read Engineering by exception</a></article>
       </div>
-      <aside class="margin-note"><span class="note-mark" aria-hidden="true">*</span><p>These are roles, not necessarily departments. The same team can do both. The interesting next step is letting the farm study the factory: an investigation might improve a delivery procedure, or establish that the procedure should disappear. <a href="https://grove.github.io/engineering-that-compounds/essays/when-the-farm-studies-the-factory.html">Follow that argument.</a> <a href="https://grove.github.io/reimagining-software-engineering/essays/what-would-we-organize-engineering-around.html">What would we organize engineering around?</a> considers how teams might be organized when a question, rather than a feature, is the starting point.</p></aside>
+      <aside class="margin-note"><span class="note-mark" aria-hidden="true">*</span><p>These are roles, not necessarily departments. The same team can do both. The farm can also study the factory. An investigation might uncover a better way to deliver software, or show that a whole step is unnecessary. <a href="https://grove.github.io/engineering-that-compounds/essays/when-the-farm-studies-the-factory.html">Follow that argument.</a> <a href="https://grove.github.io/reimagining-software-engineering/essays/what-would-we-organize-engineering-around.html">What would we organize engineering around?</a> considers how teams might be organized when a question, rather than a feature, is the starting point.</p></aside>
     </section>
 
     <section class="section shell" id="beyond-the-software-factory" aria-labelledby="beyond-the-software-factory-title">
       <div class="section-heading">
         <p class="eyebrow">A reading path</p>
         <h2 id="beyond-the-software-factory-title">Beyond the<br><em>software factory</em></h2>
-        <p>If implementation ceases to be the expensive part of a class of work, how should we organize engineering? These four essays consider the decisions, investigations, capabilities and design choices that determine what becomes possible.</p>
+        <p>When writing the software stops being the expensive part of a task, how should we organize engineering? These four essays consider the decisions, investigations, capabilities and design choices that determine what becomes possible.</p>
       </div>
       <div class="operating-models-grid">
         <article><h3><a href="https://grove.github.io/reimagining-software-engineering/essays/managing-abundant-execution-and-scarce-judgment.html">Managing abundant execution and scarce judgment</a></h3><p>When implementations arrive faster than people can evaluate them, find out which decisions need attention and which can proceed under established authority.</p></article>
@@ -160,12 +160,12 @@
         <div><p class="eyebrow">Follow the second improvement</p><h2 id="foundations-title">What did the<br><em>earlier work make easier?</em></h2></div>
         <div>
           <p>Suppose a team replaces a shared test environment with isolated environments. Setup gets easier. Later, the team uses the same machinery to compare two storage designs under the same workload. Building that comparison now takes less work.</p>
-          <p>The first result is a useful return. The second is the connection we mean by compounding: an earlier capability helps develop a new one. To judge it, include what had to be adapted and what it costs to keep both working.</p>
+          <p>The team saves time every time it sets up an environment. That's a useful return. If the new environments also make the storage comparison easier to build, the earlier investment has helped develop a different capability. When judging that benefit, include the cost of adapting the machinery and maintaining both capabilities.</p>
           <p>The <a href="../foundations.html">foundations</a> explain how learning, engineering capital and the Theory of Constraints fit together. The <a href="../paths/customer-integrations.html">worked transformation</a> follows a customer integration team through several such choices, including a design it should abandon.</p>
         </div>
       </div>
       <div class="foundation-links" id="learning">
-        <article><h3 id="learning-title">Can people still explain the system?</h3><p>After delegating a change, ask a colleague to predict an unfamiliar failure and explain what evidence would settle it. A completed task and a stronger engineer are two different results.</p><a href="https://grove.github.io/engineering-that-compounds/essays/compounding-learning.html">Read Compounding learning</a></article>
+        <article><h3 id="learning-title">Can people still explain the system?</h3><p>After delegating a change, ask a colleague to predict an unfamiliar failure and explain what evidence would settle it. Completing the task doesn't necessarily mean the engineer understands the system better.</p><a href="https://grove.github.io/engineering-that-compounds/essays/compounding-learning.html">Read Compounding learning</a></article>
         <article><h3>Could the implementation be replaced?</h3><p>Understanding the behavior we need can outlast a particular component. Whether replacing it is worthwhile depends on migration, evidence and operation as much as on writing its successor.</p><a href="https://grove.github.io/software-that-improves-with-age/essays/the-economics-of-replaceability.html">Read The economics of replaceability</a></article>
       </div>
     </section>
@@ -173,7 +173,7 @@
     <section class="practice-section" id="in-practice" aria-labelledby="practice-title">
       <div class="shell practice-heading">
         <div><p class="eyebrow">A small worked example</p><h2 id="practice-title">Two deliveries.<br><em>One payment.</em></h2></div>
-        <div><p>Keep the case that exposed a duplicate payment. Use it to test a fix, then a worker restart, then a different storage design. The example shows exactly what travels between those changes and what still has to be built.</p><a class="text-link" href="../examples/two-deliveries-one-payment.html">Try the billing example</a><p class="example-caption">A synthetic demonstration with explicit limits.</p></div>
+        <div><p>Keep the case that exposed a duplicate payment. Use it to test a fix, then a worker restart, then a different storage design. See what the original case lets you carry forward, and where you still have work to do.</p><a class="text-link" href="../examples/two-deliveries-one-payment.html">Try the billing example</a><p class="example-caption">A synthetic demonstration with explicit limits.</p></div>
       </div>
     </section>
 
@@ -203,7 +203,7 @@
     <section class="section shell" id="evidence" aria-labelledby="evidence-title">
       <div class="idea-intro">
         <div><p class="eyebrow">What we know, and what we are testing</p><h2 id="evidence-title">An ambition<br><em>to investigate</em></h2></div>
-        <div><p>We have not established a general route to 10×. The site brings together research, published accounts and proposals for changing how engineering works. Illustrative examples help examine a design; they do not establish its returns.</p><p>The <a href="../evidence.html">evidence guide</a> explains what the sources support. Our <a href="https://grove.github.io/engineering-that-compounds/research/open-questions.html">open questions</a> name observations that would support or weaken the ideas. Useful reports include failed attempts and changes that cost more than they saved.</p></div>
+        <div><p>We haven't established a general route to 10×. Some ideas here draw on research and published accounts; others are proposals to test. The illustrative examples let us explore how a change might work, but don't tell us what it would achieve in a real organization.</p><p>The <a href="../evidence.html">evidence guide</a> explains what the sources support. Our <a href="https://grove.github.io/engineering-that-compounds/research/open-questions.html">open questions</a> name observations that would support or weaken the ideas. Useful reports include failed attempts and changes that cost more than they saved.</p></div>
       </div>
     </section>
   </main>
