@@ -27,6 +27,10 @@ The [coordination comparison](https://grove.github.io/compounding-engineering/ex
 - [The strategic engineering capability catalogue](https://grove.github.io/engineering-that-compounds/essays/the-strategic-engineering-capability-catalogue.html) — Start with valuable work that remains impractical. Identify which abilities are missing and what an investment might make possible next.
 - [Software design after implementation scarcity](https://grove.github.io/software-that-improves-with-age/essays/software-design-after-implementation-scarcity.html) — Reconsider duplication, abstraction, extensibility and replacement by comparing the costs that remain when writing code gets cheaper.
 
+## The bigger picture
+
+[From Compounding Engineering to Compounding Organizations](https://grove.github.io/compounding-engineering/start/compounding-organizations.html) connects the four companion publications and the two related research directions, [Self-Steering Software Engineering](https://github.com/grove/self-steering-software-engineering) and [Adaptive Value Creation](https://github.com/grove/adaptive-value-creation). It asks how value creation and capability investment can inform strategy, using a hypothetical rental business and evidence that could distinguish compounding from ordinary reuse.
+
 ## The companion collections
 
 - [Reimagining software engineering](https://grove.github.io/reimagining-software-engineering/) questions the arrangements of engineering itself: what teams are responsible for, how solutions are chosen, and which work could become economically worthwhile.
