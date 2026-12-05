@@ -94,6 +94,34 @@
         <p>Give the investigation an owner and a cap on human review as well as model use. Define which findings may trigger an established workflow and which decisions need a person. Use sources the participants are allowed to access, keep those permissions when sharing results, and examine the work rather than ranking the people who produced it. Count false leads and corrections before widening the search.</p>
         <p><a href="https://grove.github.io/engineering-that-compounds/essays/compounding-learning.html">Compounding learning</a> develops the argument. The <a href="first-twelve-weeks.html#ai-assisted-investigation">bounded exercise in the playbook</a> puts it into an ordinary planning cycle.</p>
       </section>
+      <section id="agent-assisted-investment">
+        <h2>Try one investment with your coding agent</h2>
+        <p>Suppose the orders team keeps asking the same specialist whether a migration will block writes. Before commissioning a new tool, ask an agent to examine a few permitted examples of that wait, the current lock checks and the instructions people use. Perhaps the check already exists but nobody can find it. Perhaps the real constraint is deciding how much downtime the business can accept. Those need different responses.</p>
+        <p>Start with the <a href="investment-canvas.html">investment worksheet</a> or an existing issue. Agree on a valuable outcome, budget and authority with the people responsible. Then use a prompt like this in the project where the work happens:</p>
+        <pre>Help us investigate one recurring constraint on a valuable outcome.
+Use the Compounding Engineering investment worksheet as a reference:
+https://grove.github.io/compounding-engineering/adoption/investment-canvas.html
+
+Examine a representative change and the project's current instructions,
+tools, checks and decision records. Identify the actual constraint,
+with evidence and competing explanations. Compare keeping the current
+practice, removing a recurring dependency, and adapting existing assets.
+Recommend the smallest justified investment, or explain why none helps.
+
+State the outcome, owner, acceptance, budget, alternative, required
+assurance, and stop conditions. Include work shifted elsewhere, upkeep
+and displaced work. What distinct later capability could inherit it?
+
+Keep this assessment read-only. Do not change policies, product behavior,
+permissions or checks, spend new resources, commit, publish or deploy.
+If the owner approves an experiment, implement only the authorized change
+through the normal project workflow, preserving existing obligations.
+Leave the evidence and next action discoverable to a future worker.
+Propose a different ordinary task that can test independent use.</pre>
+        <p>After the owner approves and reviews a change, try an eligible task in a fresh agent session without mentioning the investment. For the lock check, ask an agent or colleague who did not build it to assess a different migration; see whether they find the check, understand what its result establishes and recognize when it cannot settle the question. Count setup, training, assistance and rework. Missing fresh-session support means the transfer remains untested.</p>
+        <p>Keep useful instructions and checks in the project's normal development environment rather than requiring every worker to consult an external methodology. <a href="https://github.com/grove/adaptive-agentic-software-engineering/blob/main/adoption/README.md">Adaptive Agentic Software Engineering's adoption guide</a> develops this mechanism, and its <a href="https://github.com/grove/adaptive-agentic-software-engineering/blob/main/methodology/README.md">core</a> explains recoverable outcomes and decision authority. Neither needs to be installed.</p>
+        <p>The first trial may establish that another worker can use the lock check. That is not yet compounding. A later investment might develop a new capability to evaluate an online migration under realistic concurrent load using the earlier scenarios and instrumentation. Compare its cost and quality with a credible alternative, including the adaptations and upkeep. Use the <a href="https://grove.github.io/engineering-that-compounds/research/second-capability.html">second-capability pilot</a> if that is the question worth testing. A useful local improvement does not have to enable a second capability to earn its keep.</p>
+      </section>
       <section id="where-the-capability-belongs">
         <h2>Keep it local, help a receiver, or share a service?</h2>
         <p>Start with the simplest option that fits the need. A local lock check may be enough for the orders team. If billing has the same problem, the two teams might spend a little time adapting the check together. Afterwards, billing should be able to assess its own eligible migrations.</p>
