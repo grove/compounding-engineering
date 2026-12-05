@@ -31,6 +31,8 @@ The [coordination comparison](https://grove.github.io/compounding-engineering/ex
 
 [From Compounding Engineering to Compounding Organizations](https://grove.github.io/compounding-engineering/start/compounding-organizations.html) connects the four companion publications and the two related research directions, [Self-Steering Software Engineering](https://github.com/grove/self-steering-software-engineering) and [Adaptive Value Creation](https://github.com/grove/adaptive-value-creation). It asks how value creation and capability investment can inform strategy, using a hypothetical rental business and evidence that could distinguish compounding from ordinary reuse.
 
+[Adaptive Agentic Software Engineering](https://github.com/grove/adaptive-agentic-software-engineering) complements these research directions with a project-native methodology for outcome ownership, verification and adaptation. The [agent-assisted investment exercise](https://grove.github.io/compounding-engineering/adoption/#agent-assisted-investment) shows how to try one small capability investment and check whether another worker can use it without prompting. These related projects are independent proposals, not prerequisites or evidence of compounding.
+
 ## The companion collections
 
 - [Reimagining software engineering](https://grove.github.io/reimagining-software-engineering/) questions the arrangements of engineering itself: what teams are responsible for, how solutions are chosen, and which work could become economically worthwhile.
